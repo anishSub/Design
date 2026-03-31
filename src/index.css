@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-body text-on-surface bg-background antialiased;
+  }
+}
+
+@layer utilities {
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+  }
+  .tonal-shift { transition: background-color 0.3s ease; }
+  .glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+  .medical-pattern {
+    background-color: #D6F3F4;
+    background-image: radial-gradient(#004a99 0.5px, transparent 0.5px);
+    background-size: 24px 24px;
+    background-position: 0 0;
+    opacity: 0.15;
+  }
+  .tonal-layering {
+    background: linear-gradient(180deg, rgba(214, 243, 244, 0.5) 0%, rgba(247, 249, 255, 1) 100%);
+  }
+  .progress-glow {
+    box-shadow: 0 0 15px rgba(0, 74, 153, 0.2);
+  }
+  .success-glow {
+    box-shadow: 0 0 40px -10px rgba(126, 251, 164, 0.4);
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .glass-header {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+  }
+  .lift-up {
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+  }
+  .lift-up:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 32px 64px -12px rgba(10, 29, 43, 0.06);
+  }
+  .glass-nav {
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+  .glass-effect {
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+  .text-gradient {
+    background: linear-gradient(135deg, #00346f 0%, #004a99 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
