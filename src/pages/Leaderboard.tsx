@@ -16,7 +16,7 @@ const Leaderboard: React.FC = () => {
           </nav>
         </div>
         <div className="flex items-center gap-4">
-          <button className="p-2 rounded-full hover:bg-[#e2efff] transition-colors">
+          <button aria-label="Notifications" className="p-2 rounded-full hover:bg-[#e2efff] transition-colors">
             <span className="material-symbols-outlined text-secondary">notifications</span>
           </button>
           <Link to="/profile" className="p-2 rounded-full hover:bg-[#e2efff] transition-colors">

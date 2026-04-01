@@ -16,7 +16,7 @@ const Profile: React.FC = () => {
           </div>
         </div>
         <div className="flex items-center gap-4">
-          <button className="p-2 rounded-full hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-200">
+          <button aria-label="Notifications" className="p-2 rounded-full hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-200">
             <span className="material-symbols-outlined text-slate-600">notifications</span>
           </button>
           <div className="w-8 h-8 rounded-full overflow-hidden border border-surface-variant">

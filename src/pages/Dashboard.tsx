@@ -18,7 +18,7 @@ const Dashboard: React.FC = () => {
             </nav>
           </div>
           <div className="flex items-center gap-4">
-            <button className="p-2 hover:bg-blue-50/50 rounded-lg transition-all">
+            <button aria-label="Notifications" className="p-2 hover:bg-blue-50/50 rounded-lg transition-all">
               <span className="material-symbols-outlined text-slate-600">notifications</span>
             </button>
             <Link to="/profile">
