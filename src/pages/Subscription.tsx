@@ -17,7 +17,7 @@ const Subscription: React.FC = () => {
             </div>
           </div>
           <div className="flex items-center gap-4">
-            <button className="p-2 rounded-full hover:bg-slate-50 transition-colors">
+            <button aria-label="Notifications" className="p-2 rounded-full hover:bg-slate-50 transition-colors">
               <span className="material-symbols-outlined text-slate-600">notifications</span>
             </button>
             <button className="p-2 rounded-full hover:bg-slate-50 transition-colors">

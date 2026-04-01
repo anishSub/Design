@@ -21,7 +21,7 @@ const HomeAlt: React.FC = () => {
             <Link to="/leaderboard" className="hover:text-primary transition-colors">Leaderboard</Link>
           </div>
           <div className="flex items-center space-x-4">
-            <button className="p-2.5 hover:bg-slate-100 rounded-full transition-colors">
+            <button aria-label="Notifications" className="p-2.5 hover:bg-slate-100 rounded-full transition-colors">
               <span className="material-symbols-outlined text-slate-600">notifications</span>
             </button>
             <Link to="/login" className="px-6 py-2.5 bg-primary text-white text-sm font-bold rounded-full hover:bg-primary/90 transition-all">

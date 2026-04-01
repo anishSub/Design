@@ -15,7 +15,7 @@ const ExamResults: React.FC = () => {
             <Link to="/profile" className="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors">Performance</Link>
           </div>
           <div className="flex items-center gap-4">
-            <button className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/30 rounded-lg transition-all duration-300 ease-in-out active:scale-95">
+            <button aria-label="Notifications" className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/30 rounded-lg transition-all duration-300 ease-in-out active:scale-95">
               <span className="material-symbols-outlined text-blue-900 dark:text-blue-200">notifications</span>
             </button>
             <Link to="/profile" className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/30 rounded-lg transition-all duration-300 ease-in-out active:scale-95">

@@ -16,7 +16,7 @@ const Planner: React.FC = () => {
             <Link to="/leaderboard" className="text-slate-500 hover:text-blue-700 transition-colors">Leaderboard</Link>
           </div>
           <div className="flex items-center space-x-4">
-            <button className="p-2 text-blue-900 hover:bg-blue-50/50 rounded-lg transition-all active:opacity-80">
+            <button aria-label="Notifications" className="p-2 text-blue-900 hover:bg-blue-50/50 rounded-lg transition-all active:opacity-80">
               <span className="material-symbols-outlined">notifications</span>
             </button>
             <Link to="/profile" className="h-10 w-10 rounded-full overflow-hidden border-2 border-primary-container shadow-sm">
