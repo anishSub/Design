@@ -16,11 +16,20 @@ const Home: React.FC = () => {
             <Link to="/leaderboard" className="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-200 transition-colors">Leaderboard</Link>
           </div>
           <div className="flex items-center space-x-4">
-            <button className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/20 rounded-lg active:scale-95 transition-transform duration-200">
-              <span className="material-symbols-outlined text-blue-900 dark:text-blue-400">notifications</span>
+            <button
+              aria-label="Notifications"
+              title="Notifications"
+              className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/20 rounded-lg active:scale-95 transition-transform duration-200 focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-primary"
+            >
+              <span aria-hidden="true" className="material-symbols-outlined text-blue-900 dark:text-blue-400">notifications</span>
             </button>
-            <Link to="/login" className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/20 rounded-lg active:scale-95 transition-transform duration-200">
-              <span className="material-symbols-outlined text-blue-900 dark:text-blue-400">account_circle</span>
+            <Link
+              to="/login"
+              aria-label="User Account"
+              title="User Account"
+              className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/20 rounded-lg active:scale-95 transition-transform duration-200 focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-primary"
+            >
+              <span aria-hidden="true" className="material-symbols-outlined text-blue-900 dark:text-blue-400">account_circle</span>
             </Link>
           </div>
         </nav>
@@ -271,11 +280,21 @@ const Home: React.FC = () => {
             <a href="#" className="text-slate-500 hover:text-slate-300 text-xs font-light tracking-wide transition-colors">Institutional Access</a>
           </div>
           <div className="flex gap-4">
-            <a href="#" className="w-8 h-8 rounded-full bg-slate-900 flex items-center justify-center text-blue-400 opacity-80 hover:opacity-100 transition-all">
-              <span className="material-symbols-outlined !text-sm">share</span>
+            <a
+              href="#"
+              aria-label="Share"
+              title="Share"
+              className="w-8 h-8 rounded-full bg-slate-900 flex items-center justify-center text-blue-400 opacity-80 hover:opacity-100 transition-all focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-blue-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+            >
+              <span aria-hidden="true" className="material-symbols-outlined !text-sm">share</span>
             </a>
-            <a href="#" className="w-8 h-8 rounded-full bg-slate-900 flex items-center justify-center text-blue-400 opacity-80 hover:opacity-100 transition-all">
-              <span className="material-symbols-outlined !text-sm">forum</span>
+            <a
+              href="#"
+              aria-label="Community Forum"
+              title="Community Forum"
+              className="w-8 h-8 rounded-full bg-slate-900 flex items-center justify-center text-blue-400 opacity-80 hover:opacity-100 transition-all focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-blue-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+            >
+              <span aria-hidden="true" className="material-symbols-outlined !text-sm">forum</span>
             </a>
           </div>
         </div>
