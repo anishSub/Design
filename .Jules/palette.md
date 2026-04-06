@@ -1,0 +1,3 @@
+## 2024-04-06 - Material Symbols Ligature Readability
+**Learning:** This app extensively uses Material Symbols inside `<span>` tags. Without `aria-hidden="true"`, screen readers announce the raw ligature names (e.g., "arrow_forward", "medical_services", "notifications") instead of meaningful descriptions, causing a confusing and unprofessional UX.
+**Action:** When using Material Symbols inside interactive elements like buttons or links, always add `aria-hidden="true"` to the `<span>` containing the symbol text to hide it from screen readers, and provide the accessible name directly on the parent element using `aria-label` and `title`.
