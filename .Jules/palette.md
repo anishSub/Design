@@ -1,0 +1,3 @@
+## 2024-04-09 - Accessible Material Symbols in Icon-Only Buttons
+**Learning:** Screen readers often try to read the text content of the Material Symbols span (e.g., "notifications", "account_circle", "edit") which can be confusing or lack necessary context, especially when used inside an interactive element.
+**Action:** When using Material Symbols within interactive elements like buttons or links, always add `aria-hidden="true"` to the `<span>` containing the symbol to hide it from screen readers, and provide the accessible name directly on the parent interactive element using `aria-label` and `title`. Also ensure elements have a `focus-visible` ring.
