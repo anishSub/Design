@@ -1,0 +1,3 @@
+## 2026-04-15 - Material Symbol Accessibility
+**Learning:** The application heavily uses Google Material Symbols via `<span className="material-symbols-outlined">`, but these span elements are generally missing `aria-hidden="true"`. This causes screen readers to read out the ligature text (e.g., "notifications"), which is often redundant or confusing when the parent element lacks a proper `aria-label`.
+**Action:** When working with Material Symbols inside interactive elements, always ensure the parent has an `aria-label` (and `title` for sighted users), and explicitly add `aria-hidden="true"` to the icon span itself to hide it from assistive technologies.
