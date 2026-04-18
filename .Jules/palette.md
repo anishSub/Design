@@ -1,0 +1,3 @@
+## 2026-04-17 - Inconsistent Accessibility on Navigation Items
+**Learning:** Icon-only navigation links and buttons across the site frequently omit screen-reader descriptions and focus styles. The usage of `<span className="material-symbols-outlined">icon_name</span>` inside these interactive elements results in screen readers reading the literal icon string ("account_circle") instead of the intended action.
+**Action:** Always add `aria-label`, `title`, and `focus-visible:ring-2 focus-visible:ring-primary outline-none` to icon-only links/buttons, and crucially, add `aria-hidden="true"` to the inner Material Symbol span.
