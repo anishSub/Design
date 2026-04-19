@@ -16,10 +16,14 @@ const Planner: React.FC = () => {
             <Link to="/leaderboard" className="text-slate-500 hover:text-blue-700 transition-colors">Leaderboard</Link>
           </div>
           <div className="flex items-center space-x-4">
-            <button className="p-2 text-blue-900 hover:bg-blue-50/50 rounded-lg transition-all active:opacity-80">
-              <span className="material-symbols-outlined">notifications</span>
+            <button
+              className="p-2 text-blue-900 hover:bg-blue-50/50 rounded-lg transition-all active:opacity-80 focus-visible:ring-2 focus-visible:ring-primary outline-none"
+              aria-label="Notifications"
+              title="Notifications"
+            >
+              <span className="material-symbols-outlined" aria-hidden="true">notifications</span>
             </button>
-            <Link to="/profile" className="h-10 w-10 rounded-full overflow-hidden border-2 border-primary-container shadow-sm">
+            <Link to="/profile" className="h-10 w-10 rounded-full overflow-hidden border-2 border-primary-container shadow-sm focus-visible:ring-2 focus-visible:ring-primary outline-none">
               <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDE8q5UkpIGDcOSIXvcSu02x-fqntD2O8RidAUIwCikKGPBDiVu_y3u3uCfg7fb94rF4Aj3h1pi0Eep-xcOCVS-txoX0rOTyk3YqS2p4SjF3YNZViGjGB_Q2LiuGIBCtWfB3wktx8jwTx4oeHpyQ2ECcSneHisXkX3F4Xh0m7c9JD5CKGOiwAuRTFqbboNtdGcTRnPuNiL6oIZVgYDsQ0pCZbPq7dmPlaEuxLhKOwha9fnqMx3cdkh0bB3Pz5NBsUmwmlP_Wm9bL8b" alt="User profile avatar" data-alt="professional portrait of a healthcare worker smiling in a clean hospital environment with soft lighting" className="h-full w-full object-cover" />
             </Link>
           </div>
@@ -94,10 +98,14 @@ const Planner: React.FC = () => {
                 <div className="bg-surface-container-lowest p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow group">
                   <div className="flex justify-between items-start mb-4">
                     <div className="bg-surface-container p-2 rounded-full">
-                      <span className="material-symbols-outlined text-secondary text-sm">medication</span>
+                      <span className="material-symbols-outlined text-secondary text-sm" aria-hidden="true">medication</span>
                     </div>
-                    <button className="opacity-0 group-hover:opacity-100 transition-opacity">
-                      <span className="material-symbols-outlined text-on-surface-variant text-lg">more_vert</span>
+                    <button
+                      className="opacity-0 group-hover:opacity-100 focus-visible:opacity-100 transition-opacity focus-visible:ring-2 focus-visible:ring-primary outline-none rounded-md"
+                      aria-label="More options for Practice Pharmacology"
+                      title="More options"
+                    >
+                      <span className="material-symbols-outlined text-on-surface-variant text-lg" aria-hidden="true">more_vert</span>
                     </button>
                   </div>
                   <h5 className="font-bold text-primary mb-2">Practice Pharmacology</h5>
@@ -111,10 +119,14 @@ const Planner: React.FC = () => {
                 <div className="bg-surface-container-lowest p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow group">
                   <div className="flex justify-between items-start mb-4">
                     <div className="bg-surface-container p-2 rounded-full">
-                      <span className="material-symbols-outlined text-secondary text-sm">science</span>
+                      <span className="material-symbols-outlined text-secondary text-sm" aria-hidden="true">science</span>
                     </div>
-                    <button className="opacity-0 group-hover:opacity-100 transition-opacity">
-                      <span className="material-symbols-outlined text-on-surface-variant text-lg">more_vert</span>
+                    <button
+                      className="opacity-0 group-hover:opacity-100 focus-visible:opacity-100 transition-opacity focus-visible:ring-2 focus-visible:ring-primary outline-none rounded-md"
+                      aria-label="More options for Review Lab Values"
+                      title="More options"
+                    >
+                      <span className="material-symbols-outlined text-on-surface-variant text-lg" aria-hidden="true">more_vert</span>
                     </button>
                   </div>
                   <h5 className="font-bold text-primary mb-2">Review Lab Values</h5>
@@ -135,12 +147,18 @@ const Planner: React.FC = () => {
                   <span className="text-xs font-bold text-on-surface-variant bg-surface-container px-2 py-0.5 rounded-full">1</span>
                 </div>
 
-                <div className="bg-surface-container-lowest p-6 rounded-lg shadow-sm border-l-4 border-primary-container">
+                <div className="bg-surface-container-lowest p-6 rounded-lg shadow-sm border-l-4 border-primary-container group">
                   <div className="flex justify-between items-start mb-4">
                     <div className="bg-surface-container p-2 rounded-full">
-                      <span className="material-symbols-outlined text-secondary text-sm">stethoscope</span>
+                      <span className="material-symbols-outlined text-secondary text-sm" aria-hidden="true">stethoscope</span>
                     </div>
-                    <button><span className="material-symbols-outlined text-on-surface-variant text-lg">more_vert</span></button>
+                    <button
+                      className="opacity-0 group-hover:opacity-100 focus-visible:opacity-100 transition-opacity focus-visible:ring-2 focus-visible:ring-primary outline-none rounded-md"
+                      aria-label="More options for Mental Health Assessment"
+                      title="More options"
+                    >
+                      <span className="material-symbols-outlined text-on-surface-variant text-lg" aria-hidden="true">more_vert</span>
+                    </button>
                   </div>
                   <h5 className="font-bold text-primary mb-2">Mental Health Assessment</h5>
                   <div className="flex flex-wrap gap-2 mb-4">
@@ -241,8 +259,12 @@ const Planner: React.FC = () => {
       </main>
 
       {/* FAB */}
-      <button className="fixed bottom-10 right-10 w-16 h-16 bg-primary-container text-on-primary rounded-full shadow-2xl shadow-primary/40 flex items-center justify-center hover:scale-105 active:scale-95 transition-all z-40 group">
-        <span className="material-symbols-outlined text-3xl group-hover:rotate-90 transition-transform">add</span>
+      <button
+        className="fixed bottom-10 right-10 w-16 h-16 bg-primary-container text-on-primary rounded-full shadow-2xl shadow-primary/40 flex items-center justify-center hover:scale-105 active:scale-95 transition-all z-40 group focus-visible:ring-4 focus-visible:ring-primary/50 outline-none"
+        aria-label="Add new study task"
+        title="Add new study task"
+      >
+        <span className="material-symbols-outlined text-3xl group-hover:rotate-90 transition-transform" aria-hidden="true">add</span>
       </button>
 
       {/* Footer */}
