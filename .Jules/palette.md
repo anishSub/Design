@@ -1,0 +1,3 @@
+## 2024-05-18 - Icon-Only Button Accessibility with Material Symbols
+**Learning:** Icon-only buttons using `<span className="material-symbols-outlined">icon_name</span>` are completely inaccessible to screen readers by default. The screen reader will read the text "icon_name" rather than the action, confusing users.
+**Action:** Always add `aria-label` and `title` to the parent `<button>` for semantic meaning and tooltip hover text. Always add `aria-hidden="true"` to the inner `<span>` to hide the raw symbol text from screen readers. Add focus visibility classes (`focus-visible:ring-2 focus-visible:ring-primary outline-none`) to support robust keyboard navigation.
