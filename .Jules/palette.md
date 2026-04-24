@@ -1,0 +1,3 @@
+## 2024-04-24 - Accessibility issues on interactive elements
+**Learning:** Found a recurring pattern in the dashboard components where interactive elements (icon buttons, profile links, custom stylized buttons) lack proper focus indicators (relying only on hover states) and screen reader attributes (`aria-label`, `aria-hidden` on internal generic icons).
+**Action:** When adding or updating interactive elements, strictly apply explicit focus states (`focus-visible:ring-2 focus-visible:ring-primary outline-none`) and add appropriate `aria-label`s. Ensure generic icon fonts like Material Symbols are explicitly hidden (`aria-hidden="true"`) to prevent screen readers from reading the ligature name.

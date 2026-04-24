@@ -18,10 +18,19 @@ const Dashboard: React.FC = () => {
             </nav>
           </div>
           <div className="flex items-center gap-4">
-            <button className="p-2 hover:bg-blue-50/50 rounded-lg transition-all">
-              <span className="material-symbols-outlined text-slate-600">notifications</span>
+            <button
+              className="p-2 hover:bg-blue-50/50 rounded-lg transition-all focus-visible:ring-2 focus-visible:ring-primary outline-none"
+              aria-label="View notifications"
+              title="View notifications"
+            >
+              <span className="material-symbols-outlined text-slate-600" aria-hidden="true">notifications</span>
             </button>
-            <Link to="/profile">
+            <Link
+              to="/profile"
+              className="focus-visible:ring-2 focus-visible:ring-primary outline-none rounded-full"
+              aria-label="View profile"
+              title="View profile"
+            >
               <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzWk0Mq0CY-FuHO6OZRLw8vAnNkD3drsG_4W3TVNSxmiJszbXUs4qSGqhACRGmjht1OWoO5Cdm-bRCo4j3UKmQxzJjAS1CBK3H1QUJknwVEUoKwctfNhriC6m1FI_mPwBMzu3hKkHKOXW5HYRrVKGxNQGarCZJzzJDeh_DVgHpqtT5XMPo8PpBEK30NXHfF0c4eL3OKfRBqJPSV_qVOFK2u9uTwrqBa6dqJQWq163tYp8_qD2u6WkbT1cI7d-gUiRUzAu1CYvrsLxJ" alt="User Profile Avatar" data-alt="professional portrait of a confident female medical doctor in a clean white coat in a bright clinical setting" className="w-10 h-10 rounded-full object-cover ring-2 ring-primary-container/20" />
             </Link>
           </div>
@@ -155,7 +164,12 @@ const Dashboard: React.FC = () => {
           <section className="xl:col-span-1 space-y-6">
             <div className="flex items-center justify-between">
               <h2 className="text-2xl font-bold tracking-tight">Recent Activity</h2>
-              <button className="text-primary font-semibold text-sm hover:underline">View All</button>
+              <button
+                className="text-primary font-semibold text-sm hover:underline focus-visible:ring-2 focus-visible:ring-primary outline-none rounded"
+                aria-label="View all recent activity"
+              >
+                View All
+              </button>
             </div>
             <div className="bg-surface-container-lowest rounded-lg p-8 shadow-sm space-y-8">
               <div className="relative pl-8 border-l-2 border-surface-container">
@@ -255,7 +269,10 @@ const Dashboard: React.FC = () => {
                 <span className="text-xs font-bold text-primary uppercase tracking-widest">New Resource</span>
                 <h3 className="text-2xl font-bold text-blue-950 leading-tight">Mastering the Next-Gen NCLEX (NGN) Case Studies</h3>
                 <p className="text-slate-600 leading-relaxed">Our clinical educators have released a new 4-part video series on clinical judgment measurement models.</p>
-                <button className="bg-white text-primary border-2 border-primary-container px-6 py-2 rounded-full font-bold hover:bg-primary-container hover:text-on-primary transition-all">
+                <button
+                  className="bg-white text-primary border-2 border-primary-container px-6 py-2 rounded-full font-bold hover:bg-primary-container hover:text-on-primary transition-all focus-visible:ring-2 focus-visible:ring-primary outline-none"
+                  aria-label="Watch the Mastering the Next-Gen NCLEX Case Studies video series"
+                >
                   Watch Series
                 </button>
               </div>
