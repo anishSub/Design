@@ -1,0 +1,3 @@
+## 2024-06-18 - Missing Accessible Names on Interactive Icons
+**Learning:** Found a widespread pattern across the application where interactive icon-only buttons (like the notifications bell) lack programmatic accessible names (no `aria-label`) and do not hide their structural icon text from screen readers (`aria-hidden="true"`). Furthermore, they often lack explicit keyboard focus indicators (`focus-visible`).
+**Action:** Always verify that buttons containing only icons (like `<span className="material-symbols-outlined">`) receive `aria-label`, `title`, and explicit keyboard focus states (`focus-visible:ring-2`), and ensure the inner icon span gets `aria-hidden="true"` to hide the ligature text.
