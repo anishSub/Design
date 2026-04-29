@@ -16,8 +16,12 @@ const Profile: React.FC = () => {
           </div>
         </div>
         <div className="flex items-center gap-4">
-          <button className="p-2 rounded-full hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-200">
-            <span className="material-symbols-outlined text-slate-600">notifications</span>
+          <button
+            aria-label="View notifications"
+            title="View notifications"
+            className="p-2 rounded-full hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-200 focus-visible:ring-2 focus-visible:ring-primary outline-none"
+          >
+            <span className="material-symbols-outlined text-slate-600" aria-hidden="true">notifications</span>
           </button>
           <div className="w-8 h-8 rounded-full overflow-hidden border border-surface-variant">
             <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaanTJMgEVL77RrxTAWrxWx5L68a4UOlnEuVNcZADRxZnza9nWdO0J1cHpS6Cl5UTB7BbuQOBM1fJ87HHvtKAqDzcAqMJyWZvkJxvIej-3hw5L6YQqJ6FQleX9qjDPFm16B0RBJrpoxjo88Lp8FAsguO9DwGAeuIqTHPWLU_8kwAqdxnzoIfoDQ92RF3zxPMJsCCRBbSQGQXbGMkuT45r1KNgreIUzGQmf65UR0NThMysGgd_Vp6OOGvWPKf-Daqzp3AumVZA-eQjg" alt="User profile" data-alt="Close-up portrait of a professional nurse in blue scrubs with a warm, confident expression in a bright clinical setting." />
@@ -35,8 +39,12 @@ const Profile: React.FC = () => {
             <div className="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-surface-container overflow-hidden shadow-xl">
               <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFl3o7WhGFW9VT5bjprezgBIXZBRPwbuNcX_2tgAY91XN9RknsiL3GXfKli49guegrhUsB7de4C5C-AYiIraMB0cmvCIgg51Md3kQOBuQpPTAiw3dVb_NU2da386KM1QUXQ8J656pQfJsH2O8W9DeIU-PoPgXeJu8IHTTrJ7ppNC9biHM7XTDH8sm8xiBbuic4FCwEEkAvU7-0Z7z0Otpl0EMPVQBo06myrnG1zxmax25HHDjYZzjHSD37krouazxTU32VYyR57fIG" alt="Avatar" data-alt="Professional profile photo of a healthcare worker in scrubs, bright studio lighting, soft blue background." className="w-full h-full object-cover" />
             </div>
-            <button className="absolute bottom-2 right-2 bg-primary text-white p-2 rounded-full shadow-lg hover:scale-110 transition-transform">
-              <span className="material-symbols-outlined text-sm">edit</span>
+            <button
+              aria-label="Edit profile picture"
+              title="Edit profile picture"
+              className="absolute bottom-2 right-2 bg-primary text-white p-2 rounded-full shadow-lg hover:scale-110 transition-transform focus-visible:ring-2 focus-visible:ring-white outline-none"
+            >
+              <span className="material-symbols-outlined text-sm" aria-hidden="true">edit</span>
             </button>
           </div>
 
@@ -94,32 +102,41 @@ const Profile: React.FC = () => {
               <form className="space-y-8">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">First Name</label>
-                    <input type="text" defaultValue="Sarah" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="firstName" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">First Name</label>
+                    <input id="firstName" type="text" defaultValue="Sarah" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Last Name</label>
-                    <input type="text" defaultValue="Jenkins" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="lastName" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Last Name</label>
+                    <input id="lastName" type="text" defaultValue="Jenkins" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Email Address</label>
-                    <input type="email" defaultValue="s.jenkins@clinicalux.org" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="emailAddress" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Email Address</label>
+                    <input id="emailAddress" type="email" defaultValue="s.jenkins@clinicalux.org" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Phone Number</label>
-                    <input type="tel" defaultValue="+1 (555) 902-3412" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="phoneNumber" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Phone Number</label>
+                    <input id="phoneNumber" type="tel" defaultValue="+1 (555) 902-3412" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                 </div>
 
                 <div className="pt-8 border-t border-surface-container-high">
                   <h4 className="text-sm font-bold text-secondary mb-6 flex items-center gap-2">
-                    <span className="material-symbols-outlined text-base">lock</span>
+                    <span className="material-symbols-outlined text-base" aria-hidden="true">lock</span>
                     Change Password
                   </h4>
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <input type="password" placeholder="Current Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
-                    <input type="password" placeholder="New Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
-                    <input type="password" placeholder="Confirm Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <div className="space-y-2">
+                      <label htmlFor="currentPassword" className="sr-only">Current Password</label>
+                      <input id="currentPassword" type="password" placeholder="Current Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    </div>
+                    <div className="space-y-2">
+                      <label htmlFor="newPassword" className="sr-only">New Password</label>
+                      <input id="newPassword" type="password" placeholder="New Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    </div>
+                    <div className="space-y-2">
+                      <label htmlFor="confirmPassword" className="sr-only">Confirm Password</label>
+                      <input id="confirmPassword" type="password" placeholder="Confirm Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    </div>
                   </div>
                 </div>
 
