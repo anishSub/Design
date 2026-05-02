@@ -1,0 +1,3 @@
+## 2024-05-24 - Material Symbols Accessibility Pattern
+**Learning:** Material Symbols use text ligatures (e.g., `<span class="material-symbols-outlined">notifications</span>`) which screen readers will read literally as the word "notifications" or whatever the ligature is. If this span is inside an interactive element like a `<button>` or `<Link>` that also needs a descriptive `aria-label`, the screen reader might read both or get confused, or worse, if there is no `aria-label`, read the visual-only ligature text out of context.
+**Action:** Always add `aria-hidden="true"` to the `<span>` containing the Material Symbol text to hide it from assistive technologies. Then, provide the accessible name directly on the parent interactive element using `aria-label` and `title`.
