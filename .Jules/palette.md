@@ -1,0 +1,3 @@
+## 2024-05-03 - [Missing Accessible Names on Icon-only Navigation Buttons]
+**Learning:** This application extensively duplicates top navigation bars across many page components (e.g., Dashboard, Home, Practice, Exam). Across these components, icon-only buttons (like notifications or profile avatar links) consistently lack accessible names (`aria-label`, `title`), `aria-hidden="true"` on the Material Symbols inside them, and visible focus states for keyboard navigation.
+**Action:** Always verify that `aria-label`, `title`, and explicit focus styling (e.g., `focus-visible:ring-2 focus-visible:ring-primary outline-none`) are applied to icon-only buttons. Ensure Material Symbols within these buttons have `aria-hidden="true"` to prevent screen reader clutter.
