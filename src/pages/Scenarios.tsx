@@ -17,11 +17,11 @@ const Scenarios: React.FC = () => {
             <Link to="/profile" className="text-slate-500 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-200 transition-colors">Analysis</Link>
           </div>
           <div className="flex items-center space-x-4">
-            <button className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/20 rounded-lg transition-all duration-300 ease-in-out active:scale-95">
-              <span className="material-symbols-outlined text-blue-900 dark:text-blue-300">notifications</span>
+            <button aria-label="Notifications" className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/20 rounded-lg transition-all duration-300 ease-in-out active:scale-95">
+              <span className="material-symbols-outlined text-blue-900 dark:text-blue-300" aria-hidden="true">notifications</span>
             </button>
-            <button className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/20 rounded-lg transition-all duration-300 ease-in-out active:scale-95">
-              <span className="material-symbols-outlined text-blue-900 dark:text-blue-300">help_outline</span>
+            <button aria-label="Help" className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/20 rounded-lg transition-all duration-300 ease-in-out active:scale-95">
+              <span className="material-symbols-outlined text-blue-900 dark:text-blue-300" aria-hidden="true">help_outline</span>
             </button>
             <Link to="/profile" className="h-8 w-8 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant/30">
               <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaEbS-FiGIiXT613qxN9RyRsDyaqzWvbOvvAEDk3gGNA1qJV_ITi-rH7JafLtkuEBFdY-WWmHIwgNw7DP_INtDKA4BE7rL35GIeo7pCWAYtpuWV4j4wIjJRX-5e3t1_s8XnsFCoUCt97HwUT-r-WWGuSbZ7FPifyZFIhsWqgjMqSCJlmCPXAw3N5VbaOA4Eqb14HTR9qoERp7Pr9JjC49iEts_IN18vo5rd4YRQuMJ3xieN1hPmVEl9VuleCZZS9LeBxZXWLjNAY4X" alt="User clinical profile" data-alt="professional portrait of a medical practitioner in a clean clinical environment with soft natural lighting" />

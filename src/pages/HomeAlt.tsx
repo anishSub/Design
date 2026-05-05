@@ -21,8 +21,8 @@ const HomeAlt: React.FC = () => {
             <Link to="/leaderboard" className="hover:text-primary transition-colors">Leaderboard</Link>
           </div>
           <div className="flex items-center space-x-4">
-            <button className="p-2.5 hover:bg-slate-100 rounded-full transition-colors">
-              <span className="material-symbols-outlined text-slate-600">notifications</span>
+            <button aria-label="Notifications" className="p-2.5 hover:bg-slate-100 rounded-full transition-colors">
+              <span className="material-symbols-outlined text-slate-600" aria-hidden="true">notifications</span>
             </button>
             <Link to="/login" className="px-6 py-2.5 bg-primary text-white text-sm font-bold rounded-full hover:bg-primary/90 transition-all">
               Login
@@ -280,8 +280,8 @@ const HomeAlt: React.FC = () => {
                 Empowering the next generation of nursing professionals through advanced simulation and clinical data science.
               </p>
               <div className="flex gap-4">
-                <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors"><span className="material-symbols-outlined !text-xl">share</span></a>
-                <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors"><span className="material-symbols-outlined !text-xl">forum</span></a>
+                <a aria-label="Share" title="Share" href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors"><span className="material-symbols-outlined !text-xl" aria-hidden="true">share</span></a>
+                <a aria-label="Forum" title="Forum" href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors"><span className="material-symbols-outlined !text-xl" aria-hidden="true">forum</span></a>
               </div>
             </div>
 

@@ -16,11 +16,11 @@ const Badges: React.FC = () => {
           </div>
         </div>
         <div className="flex items-center gap-4">
-          <button className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/30 rounded-full transition-all">
-            <span className="material-symbols-outlined text-slate-600">notifications</span>
+          <button aria-label="Notifications" className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/30 rounded-full transition-all">
+            <span className="material-symbols-outlined text-slate-600" aria-hidden="true">notifications</span>
           </button>
-          <Link to="/profile" className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/30 rounded-full transition-all">
-            <span className="material-symbols-outlined text-slate-600">settings</span>
+          <Link aria-label="Settings" title="Settings" to="/profile" className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/30 rounded-full transition-all">
+            <span className="material-symbols-outlined text-slate-600" aria-hidden="true">settings</span>
           </Link>
           <div className="w-8 h-8 rounded-full bg-surface-container overflow-hidden">
             <img className="w-full h-full object-cover" data-alt="professional portrait of a confident female medical student in white coat with soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXjqY94Be8ZBBRkMsIQHkyE0s1I-WBqdgqY4GQK8NqAnAFu6-0GVqk3Ob6DB1rN2LGo-leNqS-gkWsjYGwajkZeplzPGxb1p83ZEPS_Hg4XH8xYf2yoTJvCb1zV_ulPXbWhB_XbDmfqPjk8HXPmNHoNr932gQ02EUEqQb4wpu_j7mGq4y-F58K6Tv_J_DyJjMr5iLIE2SUCfiR8NnutBlEg-z-53-CZtRu_m0wGFbN4e-T-pG_CAK8akheROYfSQIFR2EHmvs8ZSSY" alt="Profile" />

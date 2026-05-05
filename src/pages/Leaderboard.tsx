@@ -16,11 +16,11 @@ const Leaderboard: React.FC = () => {
           </nav>
         </div>
         <div className="flex items-center gap-4">
-          <button className="p-2 rounded-full hover:bg-[#e2efff] transition-colors">
-            <span className="material-symbols-outlined text-secondary">notifications</span>
+          <button aria-label="Notifications" className="p-2 rounded-full hover:bg-[#e2efff] transition-colors">
+            <span className="material-symbols-outlined text-secondary" aria-hidden="true">notifications</span>
           </button>
-          <Link to="/profile" className="p-2 rounded-full hover:bg-[#e2efff] transition-colors">
-            <span className="material-symbols-outlined text-secondary">account_circle</span>
+          <Link aria-label="User profile" title="User profile" to="/profile" className="p-2 rounded-full hover:bg-[#e2efff] transition-colors">
+            <span className="material-symbols-outlined text-secondary" aria-hidden="true">account_circle</span>
           </Link>
         </div>
       </header>
