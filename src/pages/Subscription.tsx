@@ -17,11 +17,11 @@ const Subscription: React.FC = () => {
             </div>
           </div>
           <div className="flex items-center gap-4">
-            <button className="p-2 rounded-full hover:bg-slate-50 transition-colors">
-              <span className="material-symbols-outlined text-slate-600">notifications</span>
+            <button aria-label="Notifications" className="p-2 rounded-full hover:bg-slate-50 transition-colors">
+              <span className="material-symbols-outlined text-slate-600" aria-hidden="true">notifications</span>
             </button>
-            <button className="p-2 rounded-full hover:bg-slate-50 transition-colors">
-              <span className="material-symbols-outlined text-slate-600">help_outline</span>
+            <button aria-label="Help" className="p-2 rounded-full hover:bg-slate-50 transition-colors">
+              <span className="material-symbols-outlined text-slate-600" aria-hidden="true">help_outline</span>
             </button>
             <Link to="/profile">
               <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_UAO7_iruYPp1tm4u5mlCjTyJ2caBQoCQKX-bFqzqwz8BFTspt8RyOxFxkPmEBajKBMit8d7y2UmiNFQY2rUhVTJ3Lx2cQ5hU0Owe9QRmXhrgflNkgMrKVWydNwqSpO05PzJlssHz6LwGTXTuG0W_lwNjrGcQvM83kOyfPoT-tE3Q1CESQHpahQt1vgEui_hs4DLBOzJAGLyAygEq0Mt3bVjTvC3OgFQ5kvJCqbOWcp2YvWPBaJWGzHwUUCDcHU1BaX7tbC9R5sdM" alt="User clinical profile" data-alt="Professional headshot of a healthcare worker in clean medical scrubs against a neutral clinical background with soft lighting" className="w-8 h-8 rounded-full object-cover ring-2 ring-surface-container" />

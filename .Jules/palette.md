@@ -1,0 +1,3 @@
+## 2024-06-25 - Icon-only Material Symbols Accessibility
+**Learning:** Adding `aria-label` directly to an interactive element (like `<button>` or `<Link>`) provides the accessible name, but the inner `<span className="material-symbols-outlined">` may still be read out as literal text (e.g. "notifications") by some screen readers if not explicitly hidden.
+**Action:** When using Material Symbols inside interactive elements, always combine `aria-label` (and `title` for links) on the parent element with `aria-hidden="true"` on the inner `<span>` to ensure a clean, accurate screen reader experience.

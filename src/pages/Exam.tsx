@@ -33,8 +33,8 @@ const Exam: React.FC = () => {
 
           {/* Actions */}
           <div className="flex items-center gap-2">
-            <button className="p-2 rounded-full text-slate-500 hover:bg-blue-50 dark:hover:bg-blue-900/30 transition-colors scale-95 active:duration-150" title="Pause Exam">
-              <span className="material-symbols-outlined">pause_circle</span>
+            <button aria-label="Pause exam" className="p-2 rounded-full text-slate-500 hover:bg-blue-50 dark:hover:bg-blue-900/30 transition-colors scale-95 active:duration-150" title="Pause Exam">
+              <span className="material-symbols-outlined" aria-hidden="true">pause_circle</span>
             </button>
             <Link to="/dashboard" className="flex items-center gap-2 px-4 py-2 rounded-full text-slate-500 hover:bg-red-50 hover:text-error transition-colors scale-95 active:duration-150" title="Exit">
               <span className="material-symbols-outlined">logout</span>
@@ -141,8 +141,8 @@ const Exam: React.FC = () => {
       <footer className="fixed bottom-0 left-0 w-full flex justify-between items-center px-8 py-6 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md shadow-[0_-4px_20px_0_rgba(0,0,0,0.05)] z-50">
         {/* Left: Navigation */}
         <div className="flex items-center gap-6">
-          <button className="flex flex-col items-center justify-center text-slate-300 dark:text-slate-600 p-2 cursor-not-allowed transition-all opacity-50" disabled>
-            <span className="material-symbols-outlined mb-1">arrow_back</span>
+          <button aria-label="Arrow back" className="flex flex-col items-center justify-center text-slate-300 dark:text-slate-600 p-2 cursor-not-allowed transition-all opacity-50" disabled>
+            <span className="material-symbols-outlined mb-1" aria-hidden="true">arrow_back</span>
             <span className="font-sans text-[10px] uppercase font-bold tracking-widest">Previous</span>
           </button>
 
