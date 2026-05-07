@@ -4,6 +4,15 @@ import { Link } from 'react-router-dom';
 const Dashboard: React.FC = () => {
   return (
     <div className="bg-[#D6F3F4] text-on-surface min-h-screen selection:bg-primary-container selection:text-on-primary-container">
+
+      {/* Skip to main content link for accessibility */}
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:absolute focus:z-[100] focus:top-4 focus:left-4 bg-primary text-white px-4 py-2 rounded-md font-bold shadow-lg outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+      >
+        Skip to main content
+      </a>
+
       {/* TopNavBar */}
       <header className="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md shadow-sm font-sans antialiased tracking-tight">
         <div className="flex items-center justify-between px-6 h-16 w-full max-w-screen-2xl mx-auto">
@@ -64,7 +73,7 @@ const Dashboard: React.FC = () => {
       </aside>
 
       {/* Main Content */}
-      <main className="pt-24 pb-12 md:pl-72 px-6 max-w-7xl mx-auto space-y-10 relative z-10">
+      <main id="main-content" tabIndex={-1} className="pt-24 pb-12 md:pl-72 px-6 max-w-7xl mx-auto space-y-10 relative z-10 focus:outline-none">
         {/* Welcome Banner */}
         <section className="relative overflow-hidden bg-gradient-to-br from-primary to-primary-container rounded-lg p-10 text-on-primary shadow-xl">
           <div className="relative z-10 max-w-2xl">

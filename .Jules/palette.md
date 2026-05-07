@@ -1,0 +1,3 @@
+## 2024-05-07 - Implement Skip to Main Content Link
+**Learning:** Adding a visually hidden "Skip to main content" link at the start of a page that becomes visible on keyboard focus is a critical accessibility pattern for keyboard users, allowing them to bypass repetitive navigation links.
+**Action:** Always include this pattern on main layout components or pages with complex headers to ensure keyboard accessibility. Make sure the target `<main>` element has `id="main-content"`, `tabIndex={-1}`, and `focus:outline-none` so it can properly receive and manage focus without displaying a default outline.
