@@ -53,19 +53,19 @@ const Pricing: React.FC = () => {
               </div>
               <ul className="space-y-4 mb-12 flex-grow">
                 <li className="flex items-center text-slate-600 font-medium text-sm">
-                  <span className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                   Unlimited practice questions
                 </li>
                 <li className="flex items-center text-slate-600 font-medium text-sm">
-                  <span className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                   Basic performance tracking
                 </li>
                 <li className="flex items-center text-slate-400 font-medium text-sm">
-                  <span className="material-symbols-outlined text-error mr-3">cancel</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-error mr-3">cancel</span>
                   No adaptive CAT exams
                 </li>
                 <li className="flex items-center text-slate-400 font-medium text-sm">
-                  <span className="material-symbols-outlined text-error mr-3">cancel</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-error mr-3">cancel</span>
                   No detailed analytics
                 </li>
               </ul>
@@ -86,23 +86,23 @@ const Pricing: React.FC = () => {
               </div>
               <ul className="space-y-4 mb-12 flex-grow">
                 <li className="flex items-center text-slate-600 font-medium text-sm">
-                  <span className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>verified</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>verified</span>
                   Everything in Free
                 </li>
                 <li className="flex items-center text-slate-600 font-medium text-sm">
-                  <span className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                   Full adaptive CAT exams
                 </li>
                 <li className="flex items-center text-slate-600 font-medium text-sm">
-                  <span className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                   Detailed analytics & charts
                 </li>
                 <li className="flex items-center text-slate-600 font-medium text-sm">
-                  <span className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                   PDF reports & Scenarios
                 </li>
                 <li className="flex items-center text-slate-600 font-medium text-sm">
-                  <span className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                   Priority support
                 </li>
               </ul>
@@ -125,19 +125,19 @@ const Pricing: React.FC = () => {
               </div>
               <ul className="space-y-4 mb-12 flex-grow">
                 <li className="flex items-center text-slate-600 font-medium text-sm">
-                  <span className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>verified</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>verified</span>
                   Everything in Monthly
                 </li>
                 <li className="flex items-center text-slate-600 font-medium text-sm">
-                  <span className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                   Lifetime access
                 </li>
                 <li className="flex items-center text-slate-600 font-medium text-sm">
-                  <span className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                   All future updates
                 </li>
                 <li className="flex items-center text-slate-600 font-medium text-sm">
-                  <span className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary mr-3" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                   VIP support
                 </li>
               </ul>
@@ -168,26 +168,26 @@ const Pricing: React.FC = () => {
                   <tr className="hover:bg-blue-50/30 transition-colors">
                     <td className="p-8 text-sm font-semibold text-slate-700">Adaptive CAT Exams</td>
                     <td className="p-8 text-center text-slate-400">—</td>
-                    <td className="p-8 text-center text-tertiary"><span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
-                    <td className="p-8 text-center text-tertiary"><span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
+                    <td className="p-8 text-center text-tertiary"><span aria-hidden="true" className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
+                    <td className="p-8 text-center text-tertiary"><span aria-hidden="true" className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
                   </tr>
                   <tr className="hover:bg-blue-50/30 transition-colors">
                     <td className="p-8 text-sm font-semibold text-slate-700">AI Performance Insights</td>
                     <td className="p-8 text-center text-slate-400">Basic</td>
-                    <td className="p-8 text-center text-tertiary"><span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
-                    <td className="p-8 text-center text-tertiary"><span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
+                    <td className="p-8 text-center text-tertiary"><span aria-hidden="true" className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
+                    <td className="p-8 text-center text-tertiary"><span aria-hidden="true" className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
                   </tr>
                   <tr className="hover:bg-blue-50/30 transition-colors">
                     <td className="p-8 text-sm font-semibold text-slate-700">Case Study Scenarios</td>
                     <td className="p-8 text-center text-slate-400">—</td>
-                    <td className="p-8 text-center text-tertiary"><span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
-                    <td className="p-8 text-center text-tertiary"><span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
+                    <td className="p-8 text-center text-tertiary"><span aria-hidden="true" className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
+                    <td className="p-8 text-center text-tertiary"><span aria-hidden="true" className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
                   </tr>
                   <tr className="hover:bg-blue-50/30 transition-colors">
                     <td className="p-8 text-sm font-semibold text-slate-700">PDF Score Reports</td>
                     <td className="p-8 text-center text-slate-400">—</td>
-                    <td className="p-8 text-center text-tertiary"><span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
-                    <td className="p-8 text-center text-tertiary"><span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
+                    <td className="p-8 text-center text-tertiary"><span aria-hidden="true" className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
+                    <td className="p-8 text-center text-tertiary"><span aria-hidden="true" className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>check</span></td>
                   </tr>
                   <tr className="hover:bg-blue-50/30 transition-colors">
                     <td className="p-8 text-sm font-semibold text-slate-700">Support Level</td>
@@ -214,7 +214,7 @@ const Pricing: React.FC = () => {
               <details className="group bg-surface-container-lowest rounded-lg overflow-hidden border border-transparent open:border-primary/10 transition-all">
                 <summary className="flex justify-between items-center p-6 cursor-pointer list-none focus:outline-none">
                   <span className="font-bold text-primary">Can I cancel my subscription anytime?</span>
-                  <span className="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
                 </summary>
                 <div className="px-6 pb-6 text-slate-600 text-sm leading-relaxed">
                   Yes, absolutely. You can cancel your monthly subscription at any time from your account settings. You will continue to have access to premium features until the end of your current billing cycle.
@@ -225,7 +225,7 @@ const Pricing: React.FC = () => {
               <details className="group bg-surface-container-lowest rounded-lg overflow-hidden border border-transparent open:border-primary/10 transition-all">
                 <summary className="flex justify-between items-center p-6 cursor-pointer list-none focus:outline-none">
                   <span className="font-bold text-primary">What payment methods do you accept?</span>
-                  <span className="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
                 </summary>
                 <div className="px-6 pb-6 text-slate-600 text-sm leading-relaxed">
                   We accept all major credit cards, debit cards, UPI, and net banking options. All transactions are processed through a secure clinical-grade encrypted payment gateway.
@@ -236,7 +236,7 @@ const Pricing: React.FC = () => {
               <details className="group bg-surface-container-lowest rounded-lg overflow-hidden border border-transparent open:border-primary/10 transition-all">
                 <summary className="flex justify-between items-center p-6 cursor-pointer list-none focus:outline-none">
                   <span className="font-bold text-primary">Is the NCLEX simulation updated for the latest exam format?</span>
-                  <span className="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
                 </summary>
                 <div className="px-6 pb-6 text-slate-600 text-sm leading-relaxed">
                   Our questions and CAT (Computerized Adaptive Testing) simulation are updated bi-weekly to reflect the latest NGN (Next Generation NCLEX) format, including case studies and new item types.
@@ -247,7 +247,7 @@ const Pricing: React.FC = () => {
               <details className="group bg-surface-container-lowest rounded-lg overflow-hidden border border-transparent open:border-primary/10 transition-all">
                 <summary className="flex justify-between items-center p-6 cursor-pointer list-none focus:outline-none">
                   <span className="font-bold text-primary">How does the money-back guarantee work?</span>
-                  <span className="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-primary group-open:rotate-180 transition-transform">expand_more</span>
                 </summary>
                 <div className="px-6 pb-6 text-slate-600 text-sm leading-relaxed">
                   We offer a "Pass Guarantee." If you complete 100% of our course and fail the NCLEX within 30 days, we will provide a full refund or extend your access for free until you pass.

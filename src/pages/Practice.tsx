@@ -15,11 +15,11 @@ const Practice: React.FC = () => {
           <Link to="/leaderboard" className="text-slate-500 hover:text-blue-800 transition-colors">Leaderboard</Link>
         </div>
         <div className="flex items-center gap-4">
-          <button className="p-2 hover:bg-blue-50/50 rounded-lg active:scale-95 duration-200 transition-all">
-            <span className="material-symbols-outlined text-blue-900">notifications</span>
+          <button className="p-2 hover:bg-blue-50/50 rounded-lg active:scale-95 duration-200 transition-all focus-visible:ring-2 focus-visible:ring-primary outline-none" aria-label="Notifications" title="Notifications">
+            <span aria-hidden="true" className="material-symbols-outlined text-blue-900">notifications</span>
           </button>
           <Link to="/profile" className="p-2 hover:bg-blue-50/50 rounded-lg active:scale-95 duration-200 transition-all">
-            <span className="material-symbols-outlined text-blue-900">account_circle</span>
+            <span aria-hidden="true" className="material-symbols-outlined text-blue-900">account_circle</span>
           </Link>
         </div>
       </nav>
@@ -34,7 +34,7 @@ const Practice: React.FC = () => {
             </p>
           </div>
           <div className="flex items-center gap-2 bg-surface-container-high px-6 py-3 rounded-full">
-            <span className="material-symbols-outlined text-primary" style={{ fontVariationSettings: "'FILL' 1" }}>stars</span>
+            <span aria-hidden="true" className="material-symbols-outlined text-primary" style={{ fontVariationSettings: "'FILL' 1" }}>stars</span>
             <span className="text-sm font-bold text-primary">Daily Mastery Goal: 50 Questions</span>
           </div>
         </header>
@@ -78,7 +78,7 @@ const Practice: React.FC = () => {
           {/* Fundamentals */}
           <Link to="/exam" className="lift-up bg-surface-container-lowest p-8 rounded-lg border border-transparent hover:border-primary-container/10 flex flex-col h-full">
             <div className="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center mb-6">
-              <span className="material-symbols-outlined text-secondary text-3xl">stethoscope</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-secondary text-3xl">stethoscope</span>
             </div>
             <h3 className="text-xl font-bold text-on-surface mb-2">Fundamentals</h3>
             <p className="text-sm text-on-surface-variant mb-6">Basic nursing care and comfort, safety, and hygiene.</p>
@@ -96,7 +96,7 @@ const Practice: React.FC = () => {
           {/* Pharmacology */}
           <Link to="/exam" className="lift-up bg-surface-container-lowest p-8 rounded-lg border border-transparent hover:border-primary-container/10 flex flex-col h-full">
             <div className="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center mb-6">
-              <span className="material-symbols-outlined text-secondary text-3xl">pill</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-secondary text-3xl">pill</span>
             </div>
             <h3 className="text-xl font-bold text-on-surface mb-2">Pharmacology</h3>
             <p className="text-sm text-on-surface-variant mb-6">Drug classifications, side effects, and dosage calcs.</p>
@@ -114,7 +114,7 @@ const Practice: React.FC = () => {
           {/* Med-Surg */}
           <Link to="/exam" className="lift-up bg-surface-container-lowest p-8 rounded-lg border border-transparent hover:border-primary-container/10 flex flex-col h-full">
             <div className="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center mb-6">
-              <span className="material-symbols-outlined text-secondary text-3xl">monitor_heart</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-secondary text-3xl">monitor_heart</span>
             </div>
             <h3 className="text-xl font-bold text-on-surface mb-2">Med-Surg</h3>
             <p className="text-sm text-on-surface-variant mb-6">Physiological adaptation and complex care.</p>
@@ -132,7 +132,7 @@ const Practice: React.FC = () => {
           {/* Maternal-Newborn */}
           <Link to="/exam" className="lift-up bg-surface-container-lowest p-8 rounded-lg border border-transparent hover:border-primary-container/10 flex flex-col h-full">
             <div className="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center mb-6">
-              <span className="material-symbols-outlined text-secondary text-3xl">child_care</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-secondary text-3xl">child_care</span>
             </div>
             <h3 className="text-xl font-bold text-on-surface mb-2">Maternal-Newborn</h3>
             <p className="text-sm text-on-surface-variant mb-6">Antepartum, labor, and neonatal nursing.</p>
@@ -150,7 +150,7 @@ const Practice: React.FC = () => {
           {/* Pediatrics */}
           <Link to="/exam" className="lift-up bg-surface-container-lowest p-8 rounded-lg border border-transparent hover:border-primary-container/10 flex flex-col h-full">
             <div className="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center mb-6">
-              <span className="material-symbols-outlined text-secondary text-3xl">toys</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-secondary text-3xl">toys</span>
             </div>
             <h3 className="text-xl font-bold text-on-surface mb-2">Pediatrics</h3>
             <p className="text-sm text-on-surface-variant mb-6">Growth, development, and pediatric illness.</p>
@@ -168,7 +168,7 @@ const Practice: React.FC = () => {
           {/* Mental Health */}
           <Link to="/exam" className="lift-up bg-surface-container-lowest p-8 rounded-lg border border-transparent hover:border-primary-container/10 flex flex-col h-full">
             <div className="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center mb-6">
-              <span className="material-symbols-outlined text-secondary text-3xl">psychology</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-secondary text-3xl">psychology</span>
             </div>
             <h3 className="text-xl font-bold text-on-surface mb-2">Mental Health</h3>
             <p className="text-sm text-on-surface-variant mb-6">Psychosocial integrity and therapeutic communication.</p>
@@ -186,7 +186,7 @@ const Practice: React.FC = () => {
           {/* Leadership */}
           <Link to="/exam" className="lift-up bg-surface-container-lowest p-8 rounded-lg border border-transparent hover:border-primary-container/10 flex flex-col h-full">
             <div className="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center mb-6">
-              <span className="material-symbols-outlined text-secondary text-3xl">groups</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-secondary text-3xl">groups</span>
             </div>
             <h3 className="text-xl font-bold text-on-surface mb-2">Leadership</h3>
             <p className="text-sm text-on-surface-variant mb-6">Management of care, delegation, and ethics.</p>
@@ -204,7 +204,7 @@ const Practice: React.FC = () => {
           {/* Community Health */}
           <Link to="/exam" className="lift-up bg-surface-container-lowest p-8 rounded-lg border border-transparent hover:border-primary-container/10 flex flex-col h-full">
             <div className="w-14 h-14 rounded-full bg-surface-container flex items-center justify-center mb-6">
-              <span className="material-symbols-outlined text-secondary text-3xl">public</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-secondary text-3xl">public</span>
             </div>
             <h3 className="text-xl font-bold text-on-surface mb-2">Community Health</h3>
             <p className="text-sm text-on-surface-variant mb-6">Population-based care and epidemiology.</p>

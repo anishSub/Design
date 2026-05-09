@@ -16,11 +16,11 @@ const Leaderboard: React.FC = () => {
           </nav>
         </div>
         <div className="flex items-center gap-4">
-          <button className="p-2 rounded-full hover:bg-[#e2efff] transition-colors">
-            <span className="material-symbols-outlined text-secondary">notifications</span>
+          <button className="p-2 rounded-full hover:bg-[#e2efff] transition-colors focus-visible:ring-2 focus-visible:ring-primary outline-none" aria-label="Notifications" title="Notifications">
+            <span aria-hidden="true" className="material-symbols-outlined text-secondary">notifications</span>
           </button>
           <Link to="/profile" className="p-2 rounded-full hover:bg-[#e2efff] transition-colors">
-            <span className="material-symbols-outlined text-secondary">account_circle</span>
+            <span aria-hidden="true" className="material-symbols-outlined text-secondary">account_circle</span>
           </Link>
         </div>
       </header>
@@ -33,35 +33,35 @@ const Leaderboard: React.FC = () => {
         </div>
         <nav className="flex-1 space-y-1">
           <Link to="/dashboard" className="flex items-center gap-3 text-[#1f667e] px-4 py-3 mx-2 rounded-full hover:bg-[#e2efff]/50 transition-all duration-200">
-            <span className="material-symbols-outlined">dashboard</span>
+            <span aria-hidden="true" className="material-symbols-outlined">dashboard</span>
             <span className="font-medium text-sm">Dashboard</span>
           </Link>
           <Link to="/practice" className="flex items-center gap-3 text-[#1f667e] px-4 py-3 mx-2 rounded-full hover:bg-[#e2efff]/50 transition-all duration-200">
-            <span className="material-symbols-outlined">menu_book</span>
+            <span aria-hidden="true" className="material-symbols-outlined">menu_book</span>
             <span className="font-medium text-sm">Practice</span>
           </Link>
           <Link to="/leaderboard" className="flex items-center gap-3 bg-[#e2efff] text-[#004a99] rounded-full px-4 py-3 mx-2 transition-all duration-200">
-            <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>leaderboard</span>
+            <span aria-hidden="true" className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>leaderboard</span>
             <span className="font-medium text-sm">Leaderboard</span>
           </Link>
           <Link to="/profile" className="flex items-center gap-3 text-[#1f667e] px-4 py-3 mx-2 rounded-full hover:bg-[#e2efff]/50 transition-all duration-200">
-            <span className="material-symbols-outlined">settings</span>
+            <span aria-hidden="true" className="material-symbols-outlined">settings</span>
             <span className="font-medium text-sm">Settings</span>
           </Link>
         </nav>
         <div className="px-4 mb-6">
           <Link to="/exam" className="w-full bg-primary-container text-on-primary py-4 rounded-full font-bold shadow-lg shadow-primary/20 flex items-center justify-center gap-2 hover:opacity-90 active:scale-95 transition-all">
-            <span className="material-symbols-outlined">bolt</span>
+            <span aria-hidden="true" className="material-symbols-outlined">bolt</span>
             Start Quiz
           </Link>
         </div>
         <div className="pt-4 border-t border-blue-100/30">
           <a href="#" className="flex items-center gap-3 text-[#1f667e] px-4 py-3 mx-2 rounded-full hover:bg-[#e2efff]/50 transition-all duration-200">
-            <span className="material-symbols-outlined">help</span>
+            <span aria-hidden="true" className="material-symbols-outlined">help</span>
             <span className="font-medium text-sm">Support</span>
           </a>
           <Link to="/login" className="flex items-center gap-3 text-[#1f667e] px-4 py-3 mx-2 rounded-full hover:bg-[#e2efff]/50 transition-all duration-200">
-            <span className="material-symbols-outlined">logout</span>
+            <span aria-hidden="true" className="material-symbols-outlined">logout</span>
             <span className="font-medium text-sm">Logout</span>
           </Link>
         </div>
@@ -102,7 +102,7 @@ const Leaderboard: React.FC = () => {
                   </div>
                   <h2 className="text-3xl font-bold">Clinical Expert</h2>
                   <p className="text-primary-fixed-dim/80 text-sm mt-1 flex items-center gap-1">
-                    <span className="material-symbols-outlined text-xs" style={{ fontVariationSettings: "'FILL' 1" }}>local_fire_department</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-xs" style={{ fontVariationSettings: "'FILL' 1" }}>local_fire_department</span>
                     14 Day Study Streak
                   </p>
                 </div>
@@ -112,7 +112,7 @@ const Leaderboard: React.FC = () => {
                 <div>
                   <p className="text-xs uppercase tracking-widest text-primary-fixed-dim font-bold mb-1">Your Rank</p>
                   <div className="flex items-center justify-center md:justify-end gap-2">
-                    <span className="material-symbols-outlined text-tertiary-fixed" style={{ fontVariationSettings: "'FILL' 1" }}>workspace_premium</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-tertiary-fixed" style={{ fontVariationSettings: "'FILL' 1" }}>workspace_premium</span>
                     <span className="text-5xl font-black tracking-tighter">#14</span>
                   </div>
                 </div>
@@ -157,7 +157,7 @@ const Leaderboard: React.FC = () => {
                       <td className="px-6 py-4 text-right">
                         <div className="flex items-center justify-end gap-1 text-tertiary font-bold">
                           <span>42</span>
-                          <span className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>local_fire_department</span>
+                          <span aria-hidden="true" className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>local_fire_department</span>
                         </div>
                       </td>
                     </tr>
@@ -182,7 +182,7 @@ const Leaderboard: React.FC = () => {
                       <td className="px-6 py-4 text-right">
                         <div className="flex items-center justify-end gap-1 text-tertiary font-bold">
                           <span>31</span>
-                          <span className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>local_fire_department</span>
+                          <span aria-hidden="true" className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>local_fire_department</span>
                         </div>
                       </td>
                     </tr>
@@ -207,7 +207,7 @@ const Leaderboard: React.FC = () => {
                       <td className="px-6 py-4 text-right">
                         <div className="flex items-center justify-end gap-1 text-tertiary font-bold">
                           <span>28</span>
-                          <span className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>local_fire_department</span>
+                          <span aria-hidden="true" className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>local_fire_department</span>
                         </div>
                       </td>
                     </tr>
@@ -232,7 +232,7 @@ const Leaderboard: React.FC = () => {
                       <td className="px-6 py-4 text-right">
                         <div className="flex items-center justify-end gap-1 text-secondary font-medium">
                           <span>12</span>
-                          <span className="material-symbols-outlined text-sm">local_fire_department</span>
+                          <span aria-hidden="true" className="material-symbols-outlined text-sm">local_fire_department</span>
                         </div>
                       </td>
                     </tr>
@@ -257,7 +257,7 @@ const Leaderboard: React.FC = () => {
                       <td className="px-6 py-4 text-right">
                         <div className="flex items-center justify-end gap-1 text-primary font-black">
                           <span>14</span>
-                          <span className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>local_fire_department</span>
+                          <span aria-hidden="true" className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>local_fire_department</span>
                         </div>
                       </td>
                     </tr>
@@ -282,7 +282,7 @@ const Leaderboard: React.FC = () => {
                       <td className="px-6 py-4 text-right">
                         <div className="flex items-center justify-end gap-1 text-secondary font-medium">
                           <span>9</span>
-                          <span className="material-symbols-outlined text-sm">local_fire_department</span>
+                          <span aria-hidden="true" className="material-symbols-outlined text-sm">local_fire_department</span>
                         </div>
                       </td>
                     </tr>
@@ -295,7 +295,7 @@ const Leaderboard: React.FC = () => {
                 <span className="text-sm text-secondary font-medium">Showing 10 of 1,420 aspirants</span>
                 <div className="flex gap-2">
                   <button className="p-2 rounded-lg hover:bg-surface-container-high transition-colors disabled:opacity-30" disabled>
-                    <span className="material-symbols-outlined">chevron_left</span>
+                    <span aria-hidden="true" className="material-symbols-outlined">chevron_left</span>
                   </button>
                   <button className="px-4 py-2 rounded-lg bg-primary text-white text-sm font-bold">1</button>
                   <button className="px-4 py-2 rounded-lg hover:bg-surface-container-high transition-colors text-sm font-medium">2</button>
@@ -303,7 +303,7 @@ const Leaderboard: React.FC = () => {
                   <span className="px-2 py-2">...</span>
                   <button className="px-4 py-2 rounded-lg hover:bg-surface-container-high transition-colors text-sm font-medium">142</button>
                   <button className="p-2 rounded-lg hover:bg-surface-container-high transition-colors">
-                    <span className="material-symbols-outlined">chevron_right</span>
+                    <span aria-hidden="true" className="material-symbols-outlined">chevron_right</span>
                   </button>
                 </div>
               </div>
@@ -316,7 +316,7 @@ const Leaderboard: React.FC = () => {
             <div className="bg-surface-container-lowest p-8 rounded-lg shadow-sm border border-surface-container-high relative overflow-hidden">
               <div className="absolute -right-8 -top-8 w-32 h-32 bg-primary/5 rounded-full"></div>
               <h3 className="text-xl font-bold text-primary mb-6 flex items-center gap-2">
-                <span className="material-symbols-outlined">monitoring</span>
+                <span aria-hidden="true" className="material-symbols-outlined">monitoring</span>
                 Standing Metrics
               </h3>
               <div className="space-y-8">
@@ -355,7 +355,7 @@ const Leaderboard: React.FC = () => {
 
             {/* Reward Highlight */}
             <div className="bg-gradient-to-br from-secondary to-primary p-8 rounded-lg text-white shadow-xl relative group">
-              <span className="material-symbols-outlined absolute top-4 right-4 text-white/20 text-6xl rotate-12 group-hover:rotate-0 transition-transform duration-500" style={{ fontVariationSettings: "'FILL' 1" }}>workspace_premium</span>
+              <span aria-hidden="true" className="material-symbols-outlined absolute top-4 right-4 text-white/20 text-6xl rotate-12 group-hover:rotate-0 transition-transform duration-500" style={{ fontVariationSettings: "'FILL' 1" }}>workspace_premium</span>
               <h3 className="text-lg font-bold mb-2">Elite Reward Path</h3>
               <p className="text-sm text-primary-fixed-dim/90 mb-6">Stay in the top 50 for 3 consecutive weeks to unlock the "Master Clinician" badge and exclusive case studies.</p>
               <Link to="/badges" className="block text-center w-full bg-surface-container-lowest text-primary py-3 rounded-full text-sm font-bold hover:bg-white transition-colors">View Rewards</Link>
@@ -364,7 +364,7 @@ const Leaderboard: React.FC = () => {
             {/* Friends Comparison */}
             <div className="bg-surface-container-lowest p-8 rounded-lg shadow-sm border border-surface-container-high">
               <h3 className="text-xl font-bold text-primary mb-6 flex items-center gap-2">
-                <span className="material-symbols-outlined">group</span>
+                <span aria-hidden="true" className="material-symbols-outlined">group</span>
                 Friends Activity
               </h3>
               <div className="space-y-4">
@@ -398,19 +398,19 @@ const Leaderboard: React.FC = () => {
       {/* BottomNavBar (Mobile Only) */}
       <nav className="fixed bottom-0 left-0 w-full h-20 bg-white/80 backdrop-blur-lg flex justify-around items-center px-4 pb-safe border-t border-blue-50 md:hidden z-50">
         <Link to="/dashboard" className="flex flex-col items-center justify-center text-[#1f667e] px-5 py-2 transition-all active:scale-90">
-          <span className="material-symbols-outlined">home</span>
+          <span aria-hidden="true" className="material-symbols-outlined">home</span>
           <span className="font-['Inter'] text-[10px] font-bold uppercase tracking-tighter mt-1">Home</span>
         </Link>
         <Link to="/practice" className="flex flex-col items-center justify-center text-[#1f667e] px-5 py-2 transition-all active:scale-90">
-          <span className="material-symbols-outlined">edit_note</span>
+          <span aria-hidden="true" className="material-symbols-outlined">edit_note</span>
           <span className="font-['Inter'] text-[10px] font-bold uppercase tracking-tighter mt-1">Practice</span>
         </Link>
         <Link to="/leaderboard" className="flex flex-col items-center justify-center bg-[#004a99] text-white rounded-2xl px-5 py-2 transition-all active:scale-90">
-          <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>workspace_premium</span>
+          <span aria-hidden="true" className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>workspace_premium</span>
           <span className="font-['Inter'] text-[10px] font-bold uppercase tracking-tighter mt-1">Rank</span>
         </Link>
         <Link to="/profile" className="flex flex-col items-center justify-center text-[#1f667e] px-5 py-2 transition-all active:scale-90">
-          <span className="material-symbols-outlined">person</span>
+          <span aria-hidden="true" className="material-symbols-outlined">person</span>
           <span className="font-['Inter'] text-[10px] font-bold uppercase tracking-tighter mt-1">Profile</span>
         </Link>
       </nav>

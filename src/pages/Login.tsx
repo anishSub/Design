@@ -11,7 +11,7 @@ const Login: React.FC = () => {
           <div className="bg-surface-container-lowest p-10 rounded-lg shadow-sm border border-outline-variant/10">
             <div className="flex flex-col items-center mb-10">
               <div className="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mb-4 shadow-sm">
-                <span className="material-symbols-outlined text-on-primary text-3xl">stethoscope</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-on-primary text-3xl">stethoscope</span>
               </div>
               <h1 className="font-headline text-2xl font-bold tracking-tighter text-primary">Clinical Clarity</h1>
               <p className="text-on-surface-variant text-sm font-medium mt-1">NCLEX XAV Technology</p>
@@ -42,7 +42,7 @@ const Login: React.FC = () => {
 
               <Link to="/dashboard" className="w-full bg-primary-container text-on-primary py-4 rounded-full font-bold text-sm tracking-wide shadow-lg shadow-primary-container/20 hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-2">
                 <span>Login</span>
-                <span className="material-symbols-outlined text-lg">arrow_forward</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-lg">arrow_forward</span>
               </Link>
             </form>
 
@@ -76,11 +76,11 @@ const Login: React.FC = () => {
 
           <div className="mt-8 flex justify-center gap-6">
             <span className="flex items-center gap-1.5 text-xs text-secondary font-semibold">
-              <span className="material-symbols-outlined text-[16px]">verified_user</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-[16px]">verified_user</span>
               HIPAA Compliant
             </span>
             <span className="flex items-center gap-1.5 text-xs text-secondary font-semibold">
-              <span className="material-symbols-outlined text-[16px]">lock</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-[16px]">lock</span>
               256-bit Encryption
             </span>
           </div>

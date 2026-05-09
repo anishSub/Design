@@ -9,7 +9,7 @@ const HomeAlt: React.FC = () => {
         <nav className="flex justify-between items-center h-20 px-8 max-w-7xl mx-auto">
           <div className="flex items-center gap-2">
             <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
-              <span className="material-symbols-outlined text-white text-xl">medical_services</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-white text-xl">medical_services</span>
             </div>
             <div className="text-xl font-bold tracking-tight text-primary">NCLEX XAV</div>
           </div>
@@ -21,8 +21,8 @@ const HomeAlt: React.FC = () => {
             <Link to="/leaderboard" className="hover:text-primary transition-colors">Leaderboard</Link>
           </div>
           <div className="flex items-center space-x-4">
-            <button className="p-2.5 hover:bg-slate-100 rounded-full transition-colors">
-              <span className="material-symbols-outlined text-slate-600">notifications</span>
+            <button className="p-2.5 hover:bg-slate-100 rounded-full transition-colors focus-visible:ring-2 focus-visible:ring-primary outline-none" aria-label="Notifications" title="Notifications">
+              <span aria-hidden="true" className="material-symbols-outlined text-slate-600">notifications</span>
             </button>
             <Link to="/login" className="px-6 py-2.5 bg-primary text-white text-sm font-bold rounded-full hover:bg-primary/90 transition-all">
               Login
@@ -56,7 +56,7 @@ const HomeAlt: React.FC = () => {
                   Get Started Free
                 </button>
                 <button className="px-10 py-5 border-2 border-slate-200 text-slate-700 font-bold rounded-full hover:bg-slate-50 transition-all flex items-center justify-center gap-2">
-                  <span className="material-symbols-outlined text-xl">play_circle</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-xl">play_circle</span>
                   How it works
                 </button>
               </div>
@@ -82,7 +82,7 @@ const HomeAlt: React.FC = () => {
                 {/* Floating Data Points */}
                 <div className="absolute top-12 -left-12 glass-card p-5 rounded-2xl shadow-xl flex items-center gap-4 animate-bounce">
                   <div className="w-12 h-12 rounded-full bg-green-50 flex items-center justify-center">
-                    <span className="material-symbols-outlined text-green-600" style={{ fontVariationSettings: "'FILL' 1" }}>verified</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-green-600" style={{ fontVariationSettings: "'FILL' 1" }}>verified</span>
                   </div>
                   <div>
                     <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Confidence Score</p>
@@ -92,7 +92,7 @@ const HomeAlt: React.FC = () => {
 
                 <div className="absolute bottom-12 -right-6 glass-card p-5 rounded-2xl shadow-xl flex items-center gap-4">
                   <div className="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center">
-                    <span className="material-symbols-outlined text-blue-600" style={{ fontVariationSettings: "'FILL' 1" }}>clinical_notes</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-blue-600" style={{ fontVariationSettings: "'FILL' 1" }}>clinical_notes</span>
                   </div>
                   <div>
                     <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Database Size</p>
@@ -117,7 +117,7 @@ const HomeAlt: React.FC = () => {
               {/* Feature 1 */}
               <div className="feature-card bg-white p-10 rounded-2xl border border-slate-100 transition-all duration-300 group">
                 <div className="w-16 h-16 rounded-2xl bg-primary/5 flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
-                  <span className="material-symbols-outlined text-primary group-hover:text-white text-3xl">bar_chart</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-primary group-hover:text-white text-3xl">bar_chart</span>
                 </div>
                 <h3 className="text-2xl font-bold text-primary mb-4">Adaptive Testing</h3>
                 <p className="text-slate-500 leading-relaxed">Our AI-driven CAT engine adjusts difficulty in real-time based on your performance, mimicking the actual NCLEX exam logic.</p>
@@ -126,7 +126,7 @@ const HomeAlt: React.FC = () => {
               {/* Feature 2 */}
               <div className="feature-card bg-white p-10 rounded-2xl border border-slate-100 transition-all duration-300 group">
                 <div className="w-16 h-16 rounded-2xl bg-primary/5 flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
-                  <span className="material-symbols-outlined text-primary group-hover:text-white text-3xl">assignment</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-primary group-hover:text-white text-3xl">assignment</span>
                 </div>
                 <h3 className="text-2xl font-bold text-primary mb-4">Next-Gen Questions</h3>
                 <p className="text-slate-500 leading-relaxed">Master the new NGN item types: case studies, drag-and-drop, and trend questions with expert rationales for every answer.</p>
@@ -135,7 +135,7 @@ const HomeAlt: React.FC = () => {
               {/* Feature 3 */}
               <div className="feature-card bg-white p-10 rounded-2xl border border-slate-100 transition-all duration-300 group">
                 <div className="w-16 h-16 rounded-2xl bg-primary/5 flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
-                  <span className="material-symbols-outlined text-primary group-hover:text-white text-3xl">trophy</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-primary group-hover:text-white text-3xl">trophy</span>
                 </div>
                 <h3 className="text-2xl font-bold text-primary mb-4">Performance Tracking</h3>
                 <p className="text-slate-500 leading-relaxed">Visualize your progress across all clinical areas. Identify weak points with granular data analysis and percentile rankings.</p>
@@ -144,7 +144,7 @@ const HomeAlt: React.FC = () => {
               {/* Feature 4 */}
               <div className="feature-card bg-white p-10 rounded-2xl border border-slate-100 transition-all duration-300 group">
                 <div className="w-16 h-16 rounded-2xl bg-primary/5 flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
-                  <span className="material-symbols-outlined text-primary group-hover:text-white text-3xl">menu_book</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-primary group-hover:text-white text-3xl">menu_book</span>
                 </div>
                 <h3 className="text-2xl font-bold text-primary mb-4">Clinical Scenarios</h3>
                 <p className="text-slate-500 leading-relaxed">Immerse yourself in high-fidelity clinical scenarios that require critical thinking and prioritization skills needed for nursing.</p>
@@ -153,7 +153,7 @@ const HomeAlt: React.FC = () => {
               {/* Feature 5 */}
               <div className="feature-card bg-white p-10 rounded-2xl border border-slate-100 transition-all duration-300 group">
                 <div className="w-16 h-16 rounded-2xl bg-primary/5 flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
-                  <span className="material-symbols-outlined text-primary group-hover:text-white text-3xl">schedule</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-primary group-hover:text-white text-3xl">schedule</span>
                 </div>
                 <h3 className="text-2xl font-bold text-primary mb-4">Timed Practice</h3>
                 <p className="text-slate-500 leading-relaxed">Build your stamina with full-length timed exams. Learn to manage your pace while maintaining clinical accuracy.</p>
@@ -162,7 +162,7 @@ const HomeAlt: React.FC = () => {
               {/* Feature 6 */}
               <div className="feature-card bg-white p-10 rounded-2xl border border-slate-100 transition-all duration-300 group">
                 <div className="w-16 h-16 rounded-2xl bg-primary/5 flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
-                  <span className="material-symbols-outlined text-primary group-hover:text-white text-3xl">description</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-primary group-hover:text-white text-3xl">description</span>
                 </div>
                 <h3 className="text-2xl font-bold text-primary mb-4">PDF Reports</h3>
                 <p className="text-slate-500 leading-relaxed">Generate comprehensive study reports. Track your historical data and print summaries for institutional review.</p>
@@ -180,11 +180,11 @@ const HomeAlt: React.FC = () => {
               </div>
               <div className="absolute -bottom-8 -right-8 glass-card p-8 rounded-2xl shadow-2xl max-w-xs">
                 <div className="flex items-center gap-1 mb-2">
-                  <span className="material-symbols-outlined text-yellow-400 fill-1">star</span>
-                  <span className="material-symbols-outlined text-yellow-400 fill-1">star</span>
-                  <span className="material-symbols-outlined text-yellow-400 fill-1">star</span>
-                  <span className="material-symbols-outlined text-yellow-400 fill-1">star</span>
-                  <span className="material-symbols-outlined text-yellow-400 fill-1">star</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-yellow-400 fill-1">star</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-yellow-400 fill-1">star</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-yellow-400 fill-1">star</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-yellow-400 fill-1">star</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-yellow-400 fill-1">star</span>
                 </div>
                 <p className="text-sm font-bold text-primary">"The best investment for my nursing career. Passed on the first try!"</p>
               </div>
@@ -195,7 +195,7 @@ const HomeAlt: React.FC = () => {
               <h2 className="text-4xl font-black text-primary mb-8 tracking-tight">Chosen by Students, Proven by Results</h2>
               <div className="space-y-8">
                 <div className="relative pl-12">
-                  <span className="material-symbols-outlined absolute left-0 top-0 text-5xl text-primary/20">format_quote</span>
+                  <span aria-hidden="true" className="material-symbols-outlined absolute left-0 top-0 text-5xl text-primary/20">format_quote</span>
                   <p className="text-xl text-slate-600 leading-relaxed italic mb-6">
                     "I was struggling with the new NGN item types until I started using NCLEX XAV. The adaptive testing engine was exactly like the real exam. It pinpointed my weaknesses and helped me focus my study time efficiently."
                   </p>
@@ -206,7 +206,7 @@ const HomeAlt: React.FC = () => {
                 </div>
                 <div className="flex gap-4 items-center">
                   <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
-                    <span className="material-symbols-outlined text-primary">verified</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-primary">verified</span>
                   </div>
                   <p className="text-sm font-semibold text-slate-600">Verified NCLEX Taker</p>
                 </div>
@@ -235,9 +235,9 @@ const HomeAlt: React.FC = () => {
                   <span className="text-slate-400 font-medium ml-2">/forever</span>
                 </div>
                 <ul className="space-y-5 mb-12 text-on-surface-variant">
-                  <li className="flex items-center gap-4 text-sm font-semibold"><span className="material-symbols-outlined text-green-500">check_circle</span> 50 CAT Simulation Items</li>
-                  <li className="flex items-center gap-4 text-sm font-semibold"><span className="material-symbols-outlined text-green-500">check_circle</span> Basic Performance Analytics</li>
-                  <li className="flex items-center gap-4 text-sm font-semibold"><span className="material-symbols-outlined text-green-500">check_circle</span> Community Support Access</li>
+                  <li className="flex items-center gap-4 text-sm font-semibold"><span aria-hidden="true" className="material-symbols-outlined text-green-500">check_circle</span> 50 CAT Simulation Items</li>
+                  <li className="flex items-center gap-4 text-sm font-semibold"><span aria-hidden="true" className="material-symbols-outlined text-green-500">check_circle</span> Basic Performance Analytics</li>
+                  <li className="flex items-center gap-4 text-sm font-semibold"><span aria-hidden="true" className="material-symbols-outlined text-green-500">check_circle</span> Community Support Access</li>
                 </ul>
                 <button className="w-full py-5 rounded-full border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all">Start Now</button>
               </div>
@@ -253,10 +253,10 @@ const HomeAlt: React.FC = () => {
                   <span className="text-slate-400 font-medium ml-2">/term</span>
                 </div>
                 <ul className="space-y-5 mb-12 text-on-surface-variant">
-                  <li className="flex items-center gap-4 text-sm font-semibold"><span className="material-symbols-outlined text-green-500">check_circle</span> Unlimited CAT Simulations</li>
-                  <li className="flex items-center gap-4 text-sm font-semibold"><span className="material-symbols-outlined text-green-500">check_circle</span> Full NGN Case Study Library</li>
-                  <li className="flex items-center gap-4 text-sm font-semibold"><span className="material-symbols-outlined text-green-500">check_circle</span> Advanced Predictive Reporting</li>
-                  <li className="flex items-center gap-4 text-sm font-semibold"><span className="material-symbols-outlined text-green-500">check_circle</span> 24/7 Clinical Expert Mentoring</li>
+                  <li className="flex items-center gap-4 text-sm font-semibold"><span aria-hidden="true" className="material-symbols-outlined text-green-500">check_circle</span> Unlimited CAT Simulations</li>
+                  <li className="flex items-center gap-4 text-sm font-semibold"><span aria-hidden="true" className="material-symbols-outlined text-green-500">check_circle</span> Full NGN Case Study Library</li>
+                  <li className="flex items-center gap-4 text-sm font-semibold"><span aria-hidden="true" className="material-symbols-outlined text-green-500">check_circle</span> Advanced Predictive Reporting</li>
+                  <li className="flex items-center gap-4 text-sm font-semibold"><span aria-hidden="true" className="material-symbols-outlined text-green-500">check_circle</span> 24/7 Clinical Expert Mentoring</li>
                 </ul>
                 <Link to="/pricing" className="block text-center w-full py-5 rounded-full bg-primary text-white font-bold hover:bg-primary-container transition-all shadow-xl shadow-primary/30">Get Started Pro</Link>
               </div>
@@ -272,7 +272,7 @@ const HomeAlt: React.FC = () => {
             <div className="col-span-1 md:col-span-1">
               <div className="flex items-center gap-2 mb-6">
                 <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center">
-                  <span className="material-symbols-outlined text-white">medical_services</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-white">medical_services</span>
                 </div>
                 <div className="text-2xl font-bold">NCLEX XAV</div>
               </div>
@@ -280,8 +280,8 @@ const HomeAlt: React.FC = () => {
                 Empowering the next generation of nursing professionals through advanced simulation and clinical data science.
               </p>
               <div className="flex gap-4">
-                <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors"><span className="material-symbols-outlined !text-xl">share</span></a>
-                <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors"><span className="material-symbols-outlined !text-xl">forum</span></a>
+                <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors"><span aria-hidden="true" className="material-symbols-outlined !text-xl">share</span></a>
+                <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors"><span aria-hidden="true" className="material-symbols-outlined !text-xl">forum</span></a>
               </div>
             </div>
 

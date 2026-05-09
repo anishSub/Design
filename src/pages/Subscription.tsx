@@ -17,11 +17,11 @@ const Subscription: React.FC = () => {
             </div>
           </div>
           <div className="flex items-center gap-4">
-            <button className="p-2 rounded-full hover:bg-slate-50 transition-colors">
-              <span className="material-symbols-outlined text-slate-600">notifications</span>
+            <button className="p-2 rounded-full hover:bg-slate-50 transition-colors focus-visible:ring-2 focus-visible:ring-primary outline-none" aria-label="Notifications" title="Notifications">
+              <span aria-hidden="true" className="material-symbols-outlined text-slate-600">notifications</span>
             </button>
-            <button className="p-2 rounded-full hover:bg-slate-50 transition-colors">
-              <span className="material-symbols-outlined text-slate-600">help_outline</span>
+            <button className="p-2 rounded-full hover:bg-slate-50 transition-colors focus-visible:ring-2 focus-visible:ring-primary outline-none" aria-label="Help" title="Help">
+              <span aria-hidden="true" className="material-symbols-outlined text-slate-600">help_outline</span>
             </button>
             <Link to="/profile">
               <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_UAO7_iruYPp1tm4u5mlCjTyJ2caBQoCQKX-bFqzqwz8BFTspt8RyOxFxkPmEBajKBMit8d7y2UmiNFQY2rUhVTJ3Lx2cQ5hU0Owe9QRmXhrgflNkgMrKVWydNwqSpO05PzJlssHz6LwGTXTuG0W_lwNjrGcQvM83kOyfPoT-tE3Q1CESQHpahQt1vgEui_hs4DLBOzJAGLyAygEq0Mt3bVjTvC3OgFQ5kvJCqbOWcp2YvWPBaJWGzHwUUCDcHU1BaX7tbC9R5sdM" alt="User clinical profile" data-alt="Professional headshot of a healthcare worker in clean medical scrubs against a neutral clinical background with soft lighting" className="w-8 h-8 rounded-full object-cover ring-2 ring-surface-container" />
@@ -57,7 +57,7 @@ const Subscription: React.FC = () => {
               <div>
                 <div className="flex items-center gap-3 mb-6">
                   <div className="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
-                    <span className="material-symbols-outlined text-primary">workspace_premium</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-primary">workspace_premium</span>
                   </div>
                   <span className="px-4 py-1 rounded-full bg-tertiary/10 text-tertiary text-xs font-bold uppercase tracking-wider">Active</span>
                 </div>
@@ -90,24 +90,24 @@ const Subscription: React.FC = () => {
             {/* Feature Checklist */}
             <div className="lg:col-span-5 bg-surface-container rounded-lg p-8">
               <h3 className="text-xl font-bold text-primary mb-6 flex items-center gap-2">
-                <span className="material-symbols-outlined">verified</span>
+                <span aria-hidden="true" className="material-symbols-outlined">verified</span>
                 Feature Access
               </h3>
               <div className="space-y-4">
                 <div className="flex items-center gap-4 bg-surface-container-lowest p-4 rounded-xl">
-                  <span className="material-symbols-outlined text-tertiary" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                   <span className="font-medium text-on-surface">Adaptive CAT Exams</span>
                 </div>
                 <div className="flex items-center gap-4 bg-surface-container-lowest p-4 rounded-xl">
-                  <span className="material-symbols-outlined text-tertiary" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                   <span className="font-medium text-on-surface">Detailed Analytics</span>
                 </div>
                 <div className="flex items-center gap-4 bg-surface-container-lowest p-4 rounded-xl">
-                  <span className="material-symbols-outlined text-tertiary" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                   <span className="font-medium text-on-surface">Clinical Scenarios</span>
                 </div>
                 <div className="flex items-center gap-4 bg-surface-container-lowest p-4 rounded-xl">
-                  <span className="material-symbols-outlined text-tertiary" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                   <span className="font-medium text-on-surface">Priority Support</span>
                 </div>
               </div>
@@ -119,7 +119,7 @@ const Subscription: React.FC = () => {
             <div className="bg-surface-container-lowest p-6 rounded-lg shadow-sm border-b-4 border-primary">
               <div className="flex justify-between items-start mb-4">
                 <span className="text-slate-500 font-bold text-xs uppercase tracking-widest">Exams Taken</span>
-                <span className="material-symbols-outlined text-secondary">assignment</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-secondary">assignment</span>
               </div>
               <div className="text-4xl font-extrabold text-primary">12</div>
               <div className="mt-2 text-xs text-secondary font-medium">84th Percentile</div>
@@ -128,7 +128,7 @@ const Subscription: React.FC = () => {
             <div className="bg-surface-container-lowest p-6 rounded-lg shadow-sm border-b-4 border-primary-container">
               <div className="flex justify-between items-start mb-4">
                 <span className="text-slate-500 font-bold text-xs uppercase tracking-widest">Questions Practiced</span>
-                <span className="material-symbols-outlined text-secondary">quiz</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-secondary">quiz</span>
               </div>
               <div className="text-4xl font-extrabold text-primary-container">450</div>
               <div className="mt-2 text-xs text-secondary font-medium">+12% from last week</div>
@@ -137,7 +137,7 @@ const Subscription: React.FC = () => {
             <div className="bg-surface-container-lowest p-6 rounded-lg shadow-sm border-b-4 border-secondary">
               <div className="flex justify-between items-start mb-4">
                 <span className="text-slate-500 font-bold text-xs uppercase tracking-widest">Study Time</span>
-                <span className="material-symbols-outlined text-secondary">timer</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-secondary">timer</span>
               </div>
               <div className="text-4xl font-extrabold text-secondary">24h 15m</div>
               <div className="mt-2 text-xs text-secondary font-medium">Focused clinical review</div>
@@ -166,7 +166,7 @@ const Subscription: React.FC = () => {
                     <td className="py-5"><span className="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold rounded-full">PAID</span></td>
                     <td className="py-5 text-right">
                       <button className="text-primary hover:underline font-bold text-sm flex items-center justify-end gap-1 ml-auto">
-                        <span className="material-symbols-outlined text-sm">download</span>
+                        <span aria-hidden="true" className="material-symbols-outlined text-sm">download</span>
                         Download Invoice
                       </button>
                     </td>
@@ -178,7 +178,7 @@ const Subscription: React.FC = () => {
                     <td className="py-5"><span className="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold rounded-full">PAID</span></td>
                     <td className="py-5 text-right">
                       <button className="text-primary hover:underline font-bold text-sm flex items-center justify-end gap-1 ml-auto">
-                        <span className="material-symbols-outlined text-sm">download</span>
+                        <span aria-hidden="true" className="material-symbols-outlined text-sm">download</span>
                         Download Invoice
                       </button>
                     </td>
@@ -190,7 +190,7 @@ const Subscription: React.FC = () => {
                     <td className="py-5"><span className="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold rounded-full">PAID</span></td>
                     <td className="py-5 text-right">
                       <button className="text-primary hover:underline font-bold text-sm flex items-center justify-end gap-1 ml-auto">
-                        <span className="material-symbols-outlined text-sm">download</span>
+                        <span aria-hidden="true" className="material-symbols-outlined text-sm">download</span>
                         Download Invoice
                       </button>
                     </td>

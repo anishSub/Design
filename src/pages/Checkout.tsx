@@ -13,7 +13,7 @@ const Checkout: React.FC = () => {
           <div className="hidden md:flex items-center space-gap-8 gap-6 text-sm font-medium">
             <span className="text-slate-500">Subscription Step 2 of 3</span>
             <div className="flex items-center gap-2 text-blue-900 dark:text-blue-300">
-              <span className="material-symbols-outlined text-sm">lock</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-sm">lock</span>
               <span>Secure Checkout</span>
             </div>
           </div>
@@ -96,7 +96,7 @@ const Checkout: React.FC = () => {
             <div className="p-8 space-y-6">
               {/* Secure Badge */}
               <div className="flex items-center justify-center gap-2 bg-surface-container-low py-2 rounded-full">
-                <span className="material-symbols-outlined text-sm text-secondary" style={{ fontVariationSettings: "'FILL' 1" }}>lock</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-sm text-secondary" style={{ fontVariationSettings: "'FILL' 1" }}>lock</span>
                 <span className="text-[10px] font-bold uppercase tracking-widest text-secondary">Secure Encrypted Payment</span>
               </div>
 
@@ -107,7 +107,7 @@ const Checkout: React.FC = () => {
                   <div className="relative">
                     <input type="text" placeholder="0000 0000 0000 0000" className="w-full bg-white border border-outline-variant/30 rounded-lg px-4 py-3 text-sm focus:ring-2 focus:ring-primary focus:border-transparent transition-all" />
                     <div className="absolute right-4 top-1/2 -translate-y-1/2 flex gap-1">
-                      <span className="material-symbols-outlined text-slate-400 text-lg">credit_card</span>
+                      <span aria-hidden="true" className="material-symbols-outlined text-slate-400 text-lg">credit_card</span>
                     </div>
                   </div>
                 </div>
@@ -144,7 +144,7 @@ const Checkout: React.FC = () => {
               {/* CTA */}
               <Link to="/dashboard" className="w-full bg-gradient-to-br from-primary to-primary-container text-on-primary font-bold py-4 rounded-full shadow-lg hover:shadow-xl hover:scale-[1.01] transition-all flex items-center justify-center gap-3 mt-4">
                 <span>Complete Purchase</span>
-                <span className="material-symbols-outlined">arrow_forward</span>
+                <span aria-hidden="true" className="material-symbols-outlined">arrow_forward</span>
               </Link>
 
               {/* Trust Indicators */}
@@ -155,7 +155,7 @@ const Checkout: React.FC = () => {
                 </div>
 
                 <div className="flex items-start gap-3 bg-surface-container-low p-4 rounded-lg">
-                  <span className="material-symbols-outlined text-tertiary">verified_user</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-tertiary">verified_user</span>
                   <div className="text-[10px] leading-relaxed text-secondary font-medium">
                     <strong>100% Money-Back Guarantee.</strong> If you don't find value within 7 days of purchase, we will refund your entire amount—no questions asked.
                   </div>
@@ -163,11 +163,11 @@ const Checkout: React.FC = () => {
 
                 <div className="flex justify-center gap-4 text-[10px] font-bold text-slate-400 uppercase tracking-widest">
                   <div className="flex items-center gap-1">
-                    <span className="material-symbols-outlined text-sm">security</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-sm">security</span>
                     SSL SECURE
                   </div>
                   <div className="flex items-center gap-1">
-                    <span className="material-symbols-outlined text-sm">gpp_good</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-sm">gpp_good</span>
                     PCI COMPLIANT
                   </div>
                 </div>

@@ -16,11 +16,11 @@ const Badges: React.FC = () => {
           </div>
         </div>
         <div className="flex items-center gap-4">
-          <button className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/30 rounded-full transition-all">
-            <span className="material-symbols-outlined text-slate-600">notifications</span>
+          <button className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/30 rounded-full transition-all focus-visible:ring-2 focus-visible:ring-primary outline-none" aria-label="Notifications" title="Notifications">
+            <span aria-hidden="true" className="material-symbols-outlined text-slate-600">notifications</span>
           </button>
           <Link to="/profile" className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/30 rounded-full transition-all">
-            <span className="material-symbols-outlined text-slate-600">settings</span>
+            <span aria-hidden="true" className="material-symbols-outlined text-slate-600">settings</span>
           </Link>
           <div className="w-8 h-8 rounded-full bg-surface-container overflow-hidden">
             <img className="w-full h-full object-cover" data-alt="professional portrait of a confident female medical student in white coat with soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXjqY94Be8ZBBRkMsIQHkyE0s1I-WBqdgqY4GQK8NqAnAFu6-0GVqk3Ob6DB1rN2LGo-leNqS-gkWsjYGwajkZeplzPGxb1p83ZEPS_Hg4XH8xYf2yoTJvCb1zV_ulPXbWhB_XbDmfqPjk8HXPmNHoNr932gQ02EUEqQb4wpu_j7mGq4y-F58K6Tv_J_DyJjMr5iLIE2SUCfiR8NnutBlEg-z-53-CZtRu_m0wGFbN4e-T-pG_CAK8akheROYfSQIFR2EHmvs8ZSSY" alt="Profile" />
@@ -33,7 +33,7 @@ const Badges: React.FC = () => {
         <div className="mt-16 mb-8 px-2">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white">
-              <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>medical_services</span>
+              <span aria-hidden="true" className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>medical_services</span>
             </div>
             <div>
               <h2 className="text-lg font-black text-blue-900 dark:text-blue-50 leading-tight">Clinical Suite</h2>
@@ -44,30 +44,30 @@ const Badges: React.FC = () => {
 
         <nav className="space-y-2 flex-1">
           <Link to="/dashboard" className="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-xl transition-transform hover:translate-x-1">
-            <span className="material-symbols-outlined">dashboard</span>
+            <span aria-hidden="true" className="material-symbols-outlined">dashboard</span>
             <span className="text-sm font-medium">Dashboard</span>
           </Link>
           <Link to="/badges" className="flex items-center gap-3 px-4 py-3 bg-blue-600 dark:bg-blue-500 text-white rounded-xl shadow-lg shadow-blue-200/50">
-            <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>military_tech</span>
+            <span aria-hidden="true" className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>military_tech</span>
             <span className="text-sm font-medium">Badges</span>
           </Link>
           <Link to="/practice" className="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-xl transition-transform hover:translate-x-1">
-            <span className="material-symbols-outlined">menu_book</span>
+            <span aria-hidden="true" className="material-symbols-outlined">menu_book</span>
             <span className="text-sm font-medium">Library</span>
           </Link>
           <a href="#" className="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-xl transition-transform hover:translate-x-1">
-            <span className="material-symbols-outlined">style</span>
+            <span aria-hidden="true" className="material-symbols-outlined">style</span>
             <span className="text-sm font-medium">Flashcards</span>
           </a>
           <Link to="/profile" className="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-xl transition-transform hover:translate-x-1">
-            <span className="material-symbols-outlined">leaderboard</span>
+            <span aria-hidden="true" className="material-symbols-outlined">leaderboard</span>
             <span className="text-sm font-medium">Performance</span>
           </Link>
         </nav>
 
         <div className="mt-auto pt-6">
           <Link to="/practice" className="w-full py-3 bg-primary-container text-white font-semibold rounded-xl hover:opacity-90 transition-all flex items-center justify-center gap-2">
-            <span className="material-symbols-outlined text-sm">play_circle</span>
+            <span aria-hidden="true" className="material-symbols-outlined text-sm">play_circle</span>
             Resume Study
           </Link>
         </div>
@@ -78,7 +78,7 @@ const Badges: React.FC = () => {
         {/* Progress Summary Header */}
         <header className="mb-12 relative overflow-hidden bg-primary rounded-lg p-8 md:p-12 text-white">
           <div className="absolute right-0 top-0 w-1/3 h-full opacity-10 pointer-events-none">
-            <span className="material-symbols-outlined text-[200px]" style={{ fontVariationSettings: "'FILL' 1" }}>military_tech</span>
+            <span aria-hidden="true" className="material-symbols-outlined text-[200px]" style={{ fontVariationSettings: "'FILL' 1" }}>military_tech</span>
           </div>
 
           <div className="relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-8">
@@ -113,7 +113,7 @@ const Badges: React.FC = () => {
         <section className="mb-16">
           <div className="flex items-center gap-4 mb-8">
             <div className="w-12 h-12 bg-surface-container flex items-center justify-center rounded-full text-secondary">
-              <span className="material-symbols-outlined">local_fire_department</span>
+              <span aria-hidden="true" className="material-symbols-outlined">local_fire_department</span>
             </div>
             <h2 className="text-2xl font-bold text-primary">Streak Badges</h2>
           </div>
@@ -122,7 +122,7 @@ const Badges: React.FC = () => {
             {/* Badge Card: Earned */}
             <div className="bg-surface-container-lowest p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow flex flex-col items-center text-center">
               <div className="w-24 h-24 mb-4 bg-tertiary-fixed/20 rounded-full flex items-center justify-center">
-                <span className="material-symbols-outlined text-tertiary text-5xl" style={{ fontVariationSettings: "'FILL' 1" }}>workspace_premium</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-tertiary text-5xl" style={{ fontVariationSettings: "'FILL' 1" }}>workspace_premium</span>
               </div>
               <h3 className="text-lg font-bold text-on-surface mb-1">7-Day Streak</h3>
               <p className="text-sm text-on-surface-variant mb-4 px-2">Maintained daily focus for a full week.</p>
@@ -138,7 +138,7 @@ const Badges: React.FC = () => {
                 <span className="bg-on-surface/80 text-white px-3 py-1 rounded-full text-xs font-bold">LOCKED</span>
               </div>
               <div className="w-24 h-24 mb-4 grayscale flex items-center justify-center">
-                <span className="material-symbols-outlined text-outline text-5xl">lock</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-outline text-5xl">lock</span>
               </div>
               <h3 className="text-lg font-bold text-on-surface mb-1">30-Day Legend</h3>
               <p className="text-sm text-on-surface-variant mb-4 px-2 italic">Practice every day for one month.</p>
@@ -150,7 +150,7 @@ const Badges: React.FC = () => {
             {/* Badge Card: Earned */}
             <div className="bg-surface-container-lowest p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow flex flex-col items-center text-center border-l-4 border-tertiary">
               <div className="w-24 h-24 mb-4 bg-orange-100 rounded-full flex items-center justify-center">
-                <span className="material-symbols-outlined text-orange-600 text-5xl" style={{ fontVariationSettings: "'FILL' 1" }}>bolt</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-orange-600 text-5xl" style={{ fontVariationSettings: "'FILL' 1" }}>bolt</span>
               </div>
               <h3 className="text-lg font-bold text-on-surface mb-1">Speed Runner</h3>
               <p className="text-sm text-on-surface-variant mb-4 px-2">Completed 10 questions in under 5 minutes.</p>
@@ -163,7 +163,7 @@ const Badges: React.FC = () => {
             {/* Badge Card: Locked */}
             <div className="bg-surface-container-low p-6 rounded-lg flex flex-col items-center text-center opacity-60">
               <div className="w-24 h-24 mb-4 grayscale flex items-center justify-center">
-                <span className="material-symbols-outlined text-outline text-5xl">timer_3</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-outline text-5xl">timer_3</span>
               </div>
               <h3 className="text-lg font-bold text-on-surface mb-1">Weekend Warrior</h3>
               <p className="text-sm text-on-surface-variant mb-4 px-2 italic">Practice for 3 hours over any weekend.</p>
@@ -178,7 +178,7 @@ const Badges: React.FC = () => {
         <section className="mb-16">
           <div className="flex items-center gap-4 mb-8">
             <div className="w-12 h-12 bg-surface-container flex items-center justify-center rounded-full text-secondary">
-              <span className="material-symbols-outlined">quiz</span>
+              <span aria-hidden="true" className="material-symbols-outlined">quiz</span>
             </div>
             <h2 className="text-2xl font-bold text-primary">Question Badges</h2>
           </div>
@@ -187,7 +187,7 @@ const Badges: React.FC = () => {
             {/* Earned: Pharma Expert */}
             <div className="bg-surface-container-lowest p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow flex flex-col items-center text-center">
               <div className="w-24 h-24 mb-4 bg-blue-100 rounded-full flex items-center justify-center">
-                <span className="material-symbols-outlined text-blue-600 text-5xl" style={{ fontVariationSettings: "'FILL' 1" }}>medical_information</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-blue-600 text-5xl" style={{ fontVariationSettings: "'FILL' 1" }}>medical_information</span>
               </div>
               <h3 className="text-lg font-bold text-on-surface mb-1">Pharma Expert</h3>
               <p className="text-sm text-on-surface-variant mb-4 px-2">Answered 100 Pharmacology questions correctly.</p>
@@ -200,7 +200,7 @@ const Badges: React.FC = () => {
             {/* Locked: Half-Grand */}
             <div className="bg-surface-container-low p-6 rounded-lg flex flex-col items-center text-center opacity-60">
               <div className="w-24 h-24 mb-4 grayscale flex items-center justify-center">
-                <span className="material-symbols-outlined text-outline text-5xl">counter_5</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-outline text-5xl">counter_5</span>
               </div>
               <h3 className="text-lg font-bold text-on-surface mb-1">Half-Grand Club</h3>
               <p className="text-sm text-on-surface-variant mb-4 px-2 italic">Answer 500 total questions.</p>
@@ -212,7 +212,7 @@ const Badges: React.FC = () => {
             {/* Earned: Critical Thinker */}
             <div className="bg-surface-container-lowest p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow flex flex-col items-center text-center">
               <div className="w-24 h-24 mb-4 bg-purple-100 rounded-full flex items-center justify-center">
-                <span className="material-symbols-outlined text-purple-600 text-5xl" style={{ fontVariationSettings: "'FILL' 1" }}>psychology</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-purple-600 text-5xl" style={{ fontVariationSettings: "'FILL' 1" }}>psychology</span>
               </div>
               <h3 className="text-lg font-bold text-on-surface mb-1">Critical Thinker</h3>
               <p className="text-sm text-on-surface-variant mb-4 px-2">Solved 50 high-difficulty SATA questions.</p>
@@ -225,7 +225,7 @@ const Badges: React.FC = () => {
             {/* Locked: Anatomist */}
             <div className="bg-surface-container-low p-6 rounded-lg flex flex-col items-center text-center opacity-60">
               <div className="w-24 h-24 mb-4 grayscale flex items-center justify-center">
-                <span className="material-symbols-outlined text-outline text-5xl">body_system</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-outline text-5xl">body_system</span>
               </div>
               <h3 className="text-lg font-bold text-on-surface mb-1">Anatomist</h3>
               <p className="text-sm text-on-surface-variant mb-4 px-2 italic">Score 90% in Anatomy & Physio.</p>
@@ -240,7 +240,7 @@ const Badges: React.FC = () => {
         <section className="mb-16">
           <div className="flex items-center gap-4 mb-8">
             <div className="w-12 h-12 bg-surface-container flex items-center justify-center rounded-full text-secondary">
-              <span className="material-symbols-outlined">assignment_turned_in</span>
+              <span aria-hidden="true" className="material-symbols-outlined">assignment_turned_in</span>
             </div>
             <h2 className="text-2xl font-bold text-primary">Exam Badges</h2>
           </div>
@@ -249,7 +249,7 @@ const Badges: React.FC = () => {
             {/* Earned: CAT Master */}
             <div className="bg-surface-container-lowest p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow flex flex-col items-center text-center ring-2 ring-tertiary/20">
               <div className="w-24 h-24 mb-4 bg-tertiary-container rounded-full flex items-center justify-center">
-                <span className="material-symbols-outlined text-tertiary-fixed text-5xl" style={{ fontVariationSettings: "'FILL' 1" }}>trending_up</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-tertiary-fixed text-5xl" style={{ fontVariationSettings: "'FILL' 1" }}>trending_up</span>
               </div>
               <h3 className="text-lg font-bold text-on-surface mb-1">CAT Master</h3>
               <p className="text-sm text-on-surface-variant mb-4 px-2">Passed your first Computerized Adaptive Test.</p>
@@ -262,7 +262,7 @@ const Badges: React.FC = () => {
             {/* Locked: Mock Champion */}
             <div className="bg-surface-container-low p-6 rounded-lg flex flex-col items-center text-center opacity-60">
               <div className="w-24 h-24 mb-4 grayscale flex items-center justify-center">
-                <span className="material-symbols-outlined text-outline text-5xl">filter_arrow_right</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-outline text-5xl">filter_arrow_right</span>
               </div>
               <h3 className="text-lg font-bold text-on-surface mb-1">Mock Champion</h3>
               <p className="text-sm text-on-surface-variant mb-4 px-2 italic">Complete 5 Full-Length Mock Exams.</p>
@@ -274,7 +274,7 @@ const Badges: React.FC = () => {
             {/* Locked: First Attempt */}
             <div className="bg-surface-container-low p-6 rounded-lg flex flex-col items-center text-center opacity-60">
               <div className="w-24 h-24 mb-4 grayscale flex items-center justify-center">
-                <span className="material-symbols-outlined text-outline text-5xl">trophy</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-outline text-5xl">trophy</span>
               </div>
               <h3 className="text-lg font-bold text-on-surface mb-1">First Attempt Elite</h3>
               <p className="text-sm text-on-surface-variant mb-4 px-2 italic">Pass a 150-question mock with 0 wrong answers.</p>
@@ -286,7 +286,7 @@ const Badges: React.FC = () => {
             {/* Locked: Clinical Pro */}
             <div className="bg-surface-container-low p-6 rounded-lg flex flex-col items-center text-center opacity-60">
               <div className="w-24 h-24 mb-4 grayscale flex items-center justify-center">
-                <span className="material-symbols-outlined text-outline text-5xl">stethoscope</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-outline text-5xl">stethoscope</span>
               </div>
               <h3 className="text-lg font-bold text-on-surface mb-1">Clinical Strategist</h3>
               <p className="text-sm text-on-surface-variant mb-4 px-2 italic">Correctly triage 50 simulated ER cases.</p>
@@ -301,7 +301,7 @@ const Badges: React.FC = () => {
         <section className="mb-16">
           <div className="flex items-center gap-4 mb-8">
             <div className="w-12 h-12 bg-surface-container flex items-center justify-center rounded-full text-secondary">
-              <span className="material-symbols-outlined">stars</span>
+              <span aria-hidden="true" className="material-symbols-outlined">stars</span>
             </div>
             <h2 className="text-2xl font-bold text-primary">Special Achievements</h2>
           </div>
@@ -310,7 +310,7 @@ const Badges: React.FC = () => {
             {/* Large Feature Card */}
             <div className="md:col-span-2 bg-white p-8 rounded-lg shadow-sm flex flex-col md:flex-row items-center gap-8 border-l-8 border-secondary">
               <div className="w-40 h-40 shrink-0 bg-secondary/10 rounded-full flex items-center justify-center border-4 border-dashed border-secondary/30">
-                <span className="material-symbols-outlined text-secondary text-7xl" style={{ fontVariationSettings: "'FILL' 1" }}>health_and_safety</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-secondary text-7xl" style={{ fontVariationSettings: "'FILL' 1" }}>health_and_safety</span>
               </div>
               <div>
                 <span className="bg-secondary/10 text-secondary text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest mb-4 inline-block">Active Challenge</span>
@@ -327,7 +327,7 @@ const Badges: React.FC = () => {
                 <p className="text-primary-fixed text-sm opacity-80">Practice for 2 hours between 11PM and 4AM.</p>
               </div>
               <div className="mt-8 flex items-center gap-4">
-                <span className="material-symbols-outlined text-4xl opacity-50">dark_mode</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-4xl opacity-50">dark_mode</span>
                 <div className="flex-1 bg-white/20 h-2 rounded-full">
                   <div className="bg-tertiary-fixed h-full rounded-full" style={{ width: '85%' }}></div>
                 </div>
