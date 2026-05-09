@@ -15,11 +15,11 @@ const ExamResults: React.FC = () => {
             <Link to="/profile" className="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors">Performance</Link>
           </div>
           <div className="flex items-center gap-4">
-            <button className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/30 rounded-lg transition-all duration-300 ease-in-out active:scale-95">
-              <span className="material-symbols-outlined text-blue-900 dark:text-blue-200">notifications</span>
+            <button className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/30 rounded-lg transition-all duration-300 ease-in-out active:scale-95 focus-visible:ring-2 focus-visible:ring-primary outline-none" aria-label="Notifications" title="Notifications">
+              <span aria-hidden="true" className="material-symbols-outlined text-blue-900 dark:text-blue-200">notifications</span>
             </button>
             <Link to="/profile" className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/30 rounded-lg transition-all duration-300 ease-in-out active:scale-95">
-              <span className="material-symbols-outlined text-blue-900 dark:text-blue-200">account_circle</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-blue-900 dark:text-blue-200">account_circle</span>
             </Link>
           </div>
         </div>
@@ -38,7 +38,7 @@ const ExamResults: React.FC = () => {
               </div>
             </div>
             <div className="absolute -bottom-2 -right-2 bg-primary text-white p-2 rounded-full shadow-lg">
-              <span className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>verified</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>verified</span>
             </div>
           </div>
 
@@ -65,7 +65,7 @@ const ExamResults: React.FC = () => {
           <div className="col-span-1 md:col-span-1 bg-surface-container-lowest p-6 rounded-lg shadow-sm border border-outline-variant/10">
             <div className="flex justify-between items-start mb-4">
               <span className="text-xs font-bold uppercase tracking-wider text-secondary">Ability Trend</span>
-              <span className="material-symbols-outlined text-secondary text-xl">trending_up</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-secondary text-xl">trending_up</span>
             </div>
             <div className="h-16 w-full flex items-end gap-1">
               <div className="bg-surface-variant w-full h-[20%] rounded-t-sm"></div>
@@ -83,7 +83,7 @@ const ExamResults: React.FC = () => {
             <div className="flex justify-between items-start mb-2">
               <span className="text-xs font-bold uppercase tracking-wider text-secondary">Strongest</span>
               <div className="bg-tertiary/10 p-2 rounded-full">
-                <span className="material-symbols-outlined text-tertiary text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>trophy</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-tertiary text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>trophy</span>
               </div>
             </div>
             <div className="text-xl font-bold text-on-surface mb-1">Fundamentals</div>
@@ -95,7 +95,7 @@ const ExamResults: React.FC = () => {
             <div className="flex justify-between items-start mb-2">
               <span className="text-xs font-bold uppercase tracking-wider text-secondary">Focus Required</span>
               <div className="bg-error/10 p-2 rounded-full">
-                <span className="material-symbols-outlined text-error text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>target</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-error text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>target</span>
               </div>
             </div>
             <div className="text-xl font-bold text-on-surface mb-1">Pharmacology</div>
@@ -107,7 +107,7 @@ const ExamResults: React.FC = () => {
             <div className="flex justify-between items-start mb-2">
               <span className="text-xs font-bold uppercase tracking-wider text-secondary">Avg. Pace</span>
               <div className="bg-secondary/10 p-2 rounded-full">
-                <span className="material-symbols-outlined text-secondary text-lg">schedule</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-secondary text-lg">schedule</span>
               </div>
             </div>
             <div className="text-xl font-bold text-on-surface mb-1">1m 24s</div>
@@ -162,7 +162,7 @@ const ExamResults: React.FC = () => {
           <div className="bg-primary-container p-8 rounded-lg text-white flex flex-col justify-center relative overflow-hidden">
             <div className="relative z-10">
               <div className="flex items-center gap-3 mb-6">
-                <span className="material-symbols-outlined text-secondary-fixed">neurology</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-secondary-fixed">neurology</span>
                 <span className="text-xs font-bold uppercase tracking-[0.2em] text-on-primary-container">Adaptive AI Insight</span>
               </div>
               <p className="text-xl font-medium leading-relaxed mb-8">
@@ -174,7 +174,7 @@ const ExamResults: React.FC = () => {
             </div>
             {/* Decorative AI Pattern */}
             <div className="absolute top-0 right-0 opacity-10 scale-150">
-              <span className="material-symbols-outlined text-[200px]">network_node</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-[200px]">network_node</span>
             </div>
           </div>
 
@@ -232,13 +232,13 @@ const ExamResults: React.FC = () => {
         {/* Action Footer */}
         <footer className="flex flex-col sm:flex-row justify-center gap-4 py-8">
           <button className="bg-primary text-white px-8 py-4 rounded-full font-bold text-xs uppercase tracking-widest hover:shadow-xl transition-all flex items-center justify-center gap-2">
-            <span className="material-symbols-outlined text-lg">download</span> Download PDF Report
+            <span aria-hidden="true" className="material-symbols-outlined text-lg">download</span> Download PDF Report
           </button>
           <Link to="/exam" className="bg-surface-container-high text-primary px-8 py-4 rounded-full font-bold text-xs uppercase tracking-widest hover:bg-surface-variant transition-all flex items-center justify-center gap-2 border border-outline-variant/30">
-            <span className="material-symbols-outlined text-lg">refresh</span> Retake Exam
+            <span aria-hidden="true" className="material-symbols-outlined text-lg">refresh</span> Retake Exam
           </Link>
           <Link to="/practice" className="bg-surface-container-high text-primary px-8 py-4 rounded-full font-bold text-xs uppercase tracking-widest hover:bg-surface-variant transition-all flex items-center justify-center gap-2 border border-outline-variant/30">
-            <span className="material-symbols-outlined text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>bolt</span> Practice Weak Areas
+            <span aria-hidden="true" className="material-symbols-outlined text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>bolt</span> Practice Weak Areas
           </Link>
         </footer>
       </main>

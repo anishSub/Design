@@ -17,11 +17,11 @@ const Scenarios: React.FC = () => {
             <Link to="/profile" className="text-slate-500 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-200 transition-colors">Analysis</Link>
           </div>
           <div className="flex items-center space-x-4">
-            <button className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/20 rounded-lg transition-all duration-300 ease-in-out active:scale-95">
-              <span className="material-symbols-outlined text-blue-900 dark:text-blue-300">notifications</span>
+            <button className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/20 rounded-lg transition-all duration-300 ease-in-out active:scale-95 focus-visible:ring-2 focus-visible:ring-primary outline-none" aria-label="Notifications" title="Notifications">
+              <span aria-hidden="true" className="material-symbols-outlined text-blue-900 dark:text-blue-300">notifications</span>
             </button>
-            <button className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/20 rounded-lg transition-all duration-300 ease-in-out active:scale-95">
-              <span className="material-symbols-outlined text-blue-900 dark:text-blue-300">help_outline</span>
+            <button className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/20 rounded-lg transition-all duration-300 ease-in-out active:scale-95 focus-visible:ring-2 focus-visible:ring-primary outline-none" aria-label="Help" title="Help">
+              <span aria-hidden="true" className="material-symbols-outlined text-blue-900 dark:text-blue-300">help_outline</span>
             </button>
             <Link to="/profile" className="h-8 w-8 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant/30">
               <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaEbS-FiGIiXT613qxN9RyRsDyaqzWvbOvvAEDk3gGNA1qJV_ITi-rH7JafLtkuEBFdY-WWmHIwgNw7DP_INtDKA4BE7rL35GIeo7pCWAYtpuWV4j4wIjJRX-5e3t1_s8XnsFCoUCt97HwUT-r-WWGuSbZ7FPifyZFIhsWqgjMqSCJlmCPXAw3N5VbaOA4Eqb14HTR9qoERp7Pr9JjC49iEts_IN18vo5rd4YRQuMJ3xieN1hPmVEl9VuleCZZS9LeBxZXWLjNAY4X" alt="User clinical profile" data-alt="professional portrait of a medical practitioner in a clean clinical environment with soft natural lighting" />
@@ -44,7 +44,7 @@ const Scenarios: React.FC = () => {
             <div className="hidden lg:flex flex-col items-end">
               <div className="bg-surface-container p-4 rounded-lg flex items-center gap-4">
                 <div className="w-12 h-12 rounded-full bg-tertiary-container/10 flex items-center justify-center text-tertiary">
-                  <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>verified</span>
+                  <span aria-hidden="true" className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>verified</span>
                 </div>
                 <div>
                   <p className="text-sm font-bold text-primary">84% Readiness</p>
@@ -62,7 +62,7 @@ const Scenarios: React.FC = () => {
             <div className="flex items-center justify-between mb-2">
               <h2 className="text-2xl font-bold text-primary">Available Scenarios</h2>
               <div className="flex items-center gap-2 bg-surface-container-low px-3 py-1.5 rounded-full">
-                <span className="material-symbols-outlined text-sm text-secondary">filter_list</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-sm text-secondary">filter_list</span>
                 <span className="text-xs font-medium text-secondary">All Specialties</span>
               </div>
             </div>
@@ -88,7 +88,7 @@ const Scenarios: React.FC = () => {
                         Start Scenario
                       </Link>
                       <div className="flex items-center gap-1.5 text-secondary">
-                        <span className="material-symbols-outlined text-lg">history</span>
+                        <span aria-hidden="true" className="material-symbols-outlined text-lg">history</span>
                         <span className="text-xs font-medium">New</span>
                       </div>
                     </div>
@@ -153,7 +153,7 @@ const Scenarios: React.FC = () => {
                         Start Scenario
                       </Link>
                       <div className="flex items-center gap-1.5 text-secondary">
-                        <span className="material-symbols-outlined text-lg">history</span>
+                        <span aria-hidden="true" className="material-symbols-outlined text-lg">history</span>
                         <span className="text-xs font-medium">Attempted 2d ago</span>
                       </div>
                     </div>
@@ -227,7 +227,7 @@ const Scenarios: React.FC = () => {
             {/* Quick Tips Card */}
             <div className="bg-surface-container-low border border-outline-variant/20 rounded-lg p-6">
               <div className="w-10 h-10 bg-secondary/10 rounded-full flex items-center justify-center text-secondary mb-4">
-                <span className="material-symbols-outlined">lightbulb</span>
+                <span aria-hidden="true" className="material-symbols-outlined">lightbulb</span>
               </div>
               <h4 className="font-bold text-primary mb-2">Scenario Pro-Tip</h4>
               <p className="text-sm text-on-surface-variant leading-relaxed">

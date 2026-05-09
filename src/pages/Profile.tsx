@@ -16,8 +16,8 @@ const Profile: React.FC = () => {
           </div>
         </div>
         <div className="flex items-center gap-4">
-          <button className="p-2 rounded-full hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-200">
-            <span className="material-symbols-outlined text-slate-600">notifications</span>
+          <button className="p-2 rounded-full hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-200 focus-visible:ring-2 focus-visible:ring-primary outline-none" aria-label="Notifications" title="Notifications">
+            <span aria-hidden="true" className="material-symbols-outlined text-slate-600">notifications</span>
           </button>
           <div className="w-8 h-8 rounded-full overflow-hidden border border-surface-variant">
             <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaanTJMgEVL77RrxTAWrxWx5L68a4UOlnEuVNcZADRxZnza9nWdO0J1cHpS6Cl5UTB7BbuQOBM1fJ87HHvtKAqDzcAqMJyWZvkJxvIej-3hw5L6YQqJ6FQleX9qjDPFm16B0RBJrpoxjo88Lp8FAsguO9DwGAeuIqTHPWLU_8kwAqdxnzoIfoDQ92RF3zxPMJsCCRBbSQGQXbGMkuT45r1KNgreIUzGQmf65UR0NThMysGgd_Vp6OOGvWPKf-Daqzp3AumVZA-eQjg" alt="User profile" data-alt="Close-up portrait of a professional nurse in blue scrubs with a warm, confident expression in a bright clinical setting." />
@@ -35,8 +35,8 @@ const Profile: React.FC = () => {
             <div className="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-surface-container overflow-hidden shadow-xl">
               <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFl3o7WhGFW9VT5bjprezgBIXZBRPwbuNcX_2tgAY91XN9RknsiL3GXfKli49guegrhUsB7de4C5C-AYiIraMB0cmvCIgg51Md3kQOBuQpPTAiw3dVb_NU2da386KM1QUXQ8J656pQfJsH2O8W9DeIU-PoPgXeJu8IHTTrJ7ppNC9biHM7XTDH8sm8xiBbuic4FCwEEkAvU7-0Z7z0Otpl0EMPVQBo06myrnG1zxmax25HHDjYZzjHSD37krouazxTU32VYyR57fIG" alt="Avatar" data-alt="Professional profile photo of a healthcare worker in scrubs, bright studio lighting, soft blue background." className="w-full h-full object-cover" />
             </div>
-            <button className="absolute bottom-2 right-2 bg-primary text-white p-2 rounded-full shadow-lg hover:scale-110 transition-transform">
-              <span className="material-symbols-outlined text-sm">edit</span>
+            <button className="absolute bottom-2 right-2 bg-primary text-white p-2 rounded-full shadow-lg hover:scale-110 transition-transform focus-visible:ring-2 focus-visible:ring-primary outline-none" aria-label="Edit Profile" title="Edit Profile">
+              <span aria-hidden="true" className="material-symbols-outlined text-sm">edit</span>
             </button>
           </div>
 
@@ -44,18 +44,18 @@ const Profile: React.FC = () => {
             <div className="flex flex-col md:flex-row items-center md:items-baseline gap-3">
               <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight text-primary">Sarah Jenkins</h1>
               <span className="px-4 py-1 bg-tertiary-fixed text-on-tertiary-fixed text-xs font-bold rounded-full flex items-center gap-1 uppercase tracking-widest shadow-sm">
-                <span className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>workspace_premium</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'FILL' 1" }}>workspace_premium</span>
                 Level 5
               </span>
             </div>
             <p className="text-secondary font-medium">s.jenkins@clinicalux.org</p>
             <div className="flex items-center justify-center md:justify-start gap-4 text-slate-500 text-sm">
               <span className="flex items-center gap-1">
-                <span className="material-symbols-outlined text-base">calendar_today</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-base">calendar_today</span>
                 Member since Oct 2023
               </span>
               <span className="flex items-center gap-1">
-                <span className="material-symbols-outlined text-base">verified_user</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-base">verified_user</span>
                 Registered Nurse Track
               </span>
             </div>
@@ -68,19 +68,19 @@ const Profile: React.FC = () => {
           <aside className="lg:col-span-3 space-y-2">
             <nav className="flex lg:flex-col overflow-x-auto no-scrollbar gap-2 p-1 bg-surface-container rounded-lg lg:bg-transparent">
               <button className="flex items-center gap-3 px-6 py-4 rounded-full w-full whitespace-nowrap transition-all bg-primary-container text-white shadow-md">
-                <span className="material-symbols-outlined">person</span>
+                <span aria-hidden="true" className="material-symbols-outlined">person</span>
                 <span className="font-semibold">Personal Info</span>
               </button>
               <button className="flex items-center gap-3 px-6 py-4 rounded-full w-full whitespace-nowrap transition-all text-secondary hover:bg-surface-container-high">
-                <span className="material-symbols-outlined">auto_stories</span>
+                <span aria-hidden="true" className="material-symbols-outlined">auto_stories</span>
                 <span className="font-medium">Study Preferences</span>
               </button>
               <button className="flex items-center gap-3 px-6 py-4 rounded-full w-full whitespace-nowrap transition-all text-secondary hover:bg-surface-container-high">
-                <span className="material-symbols-outlined">query_stats</span>
+                <span aria-hidden="true" className="material-symbols-outlined">query_stats</span>
                 <span className="font-medium">Statistics</span>
               </button>
               <Link to="/subscription" className="flex items-center gap-3 px-6 py-4 rounded-full w-full whitespace-nowrap transition-all text-secondary hover:bg-surface-container-high">
-                <span className="material-symbols-outlined">manage_accounts</span>
+                <span aria-hidden="true" className="material-symbols-outlined">manage_accounts</span>
                 <span className="font-medium">Account</span>
               </Link>
             </nav>
@@ -113,7 +113,7 @@ const Profile: React.FC = () => {
 
                 <div className="pt-8 border-t border-surface-container-high">
                   <h4 className="text-sm font-bold text-secondary mb-6 flex items-center gap-2">
-                    <span className="material-symbols-outlined text-base">lock</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-base">lock</span>
                     Change Password
                   </h4>
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -146,7 +146,7 @@ const Profile: React.FC = () => {
                 <span className="text-xs font-bold text-slate-500 uppercase mt-1">Avg Score</span>
               </div>
               <div className="bg-primary p-6 rounded-lg shadow-lg border-0 flex flex-col items-center justify-center text-center text-white">
-                <span className="material-symbols-outlined text-tertiary-fixed mb-1" style={{ fontVariationSettings: "'FILL' 1" }}>local_fire_department</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-tertiary-fixed mb-1" style={{ fontVariationSettings: "'FILL' 1" }}>local_fire_department</span>
                 <span className="text-2xl font-black">7 Days</span>
                 <span className="text-[10px] font-bold uppercase opacity-70">Study Streak</span>
               </div>
@@ -162,7 +162,7 @@ const Profile: React.FC = () => {
                 <div className="bg-surface-container-lowest p-6 rounded-lg space-y-4">
                   <label className="text-xs font-bold uppercase tracking-wider text-slate-500">NCLEX Exam Date</label>
                   <div className="flex items-center gap-4">
-                    <span className="material-symbols-outlined text-secondary">event</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-secondary">event</span>
                     <span className="font-semibold text-on-surface">March 15, 2024</span>
                   </div>
                 </div>
@@ -185,7 +185,7 @@ const Profile: React.FC = () => {
             <div className="bg-white border-2 border-error-container rounded-lg p-8">
               <div className="flex flex-col md:flex-row items-center gap-6">
                 <div className="bg-error-container text-error p-4 rounded-full">
-                  <span className="material-symbols-outlined text-3xl">warning</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-3xl">warning</span>
                 </div>
                 <div className="flex-1 text-center md:text-left">
                   <h4 className="font-bold text-on-surface text-lg">Danger Zone</h4>

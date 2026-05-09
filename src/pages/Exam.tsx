@@ -21,7 +21,7 @@ const Exam: React.FC = () => {
           {/* Exam Metadata (Central Anchor) */}
           <div className="flex items-center gap-8">
             <div className="flex items-center gap-3 px-4 py-2 bg-surface-container rounded-full">
-              <span className="material-symbols-outlined text-primary text-sm">timer</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-primary text-sm">timer</span>
               <span className="font-mono font-bold text-primary">4:32:15</span>
               <span className="text-[10px] uppercase tracking-widest font-bold text-slate-400">Remaining</span>
             </div>
@@ -34,10 +34,10 @@ const Exam: React.FC = () => {
           {/* Actions */}
           <div className="flex items-center gap-2">
             <button className="p-2 rounded-full text-slate-500 hover:bg-blue-50 dark:hover:bg-blue-900/30 transition-colors scale-95 active:duration-150" title="Pause Exam">
-              <span className="material-symbols-outlined">pause_circle</span>
+              <span aria-hidden="true" className="material-symbols-outlined">pause_circle</span>
             </button>
             <Link to="/dashboard" className="flex items-center gap-2 px-4 py-2 rounded-full text-slate-500 hover:bg-red-50 hover:text-error transition-colors scale-95 active:duration-150" title="Exit">
-              <span className="material-symbols-outlined">logout</span>
+              <span aria-hidden="true" className="material-symbols-outlined">logout</span>
               <span className="text-sm font-bold">Exit</span>
             </Link>
           </div>
@@ -52,7 +52,7 @@ const Exam: React.FC = () => {
             {/* Clinical Badge */}
             <div className="inline-flex items-center gap-2 px-3 py-1 bg-surface-container rounded-full">
               <div className="w-6 h-6 rounded-full bg-white flex items-center justify-center">
-                <span className="material-symbols-outlined text-[14px] text-secondary">medical_information</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-[14px] text-secondary">medical_information</span>
               </div>
               <span className="text-[11px] font-bold text-secondary uppercase tracking-widest">Clinical Judgment</span>
             </div>
@@ -85,7 +85,7 @@ const Exam: React.FC = () => {
                 <label className="group flex items-center p-4 bg-surface-container-lowest rounded-xl cursor-pointer hover:bg-white transition-all border-2 border-transparent active:scale-[0.98]">
                   <div className="relative flex items-center justify-center w-6 h-6 border-2 border-outline-variant rounded group-hover:border-primary transition-colors">
                     <input type="checkbox" className="absolute opacity-0 w-full h-full cursor-pointer" />
-                    <span className="material-symbols-outlined text-primary text-lg hidden">check</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-primary text-lg hidden">check</span>
                   </div>
                   <span className="ml-4 text-sm font-medium text-on-surface">Administer prescribed intravenous furosemide.</span>
                 </label>
@@ -94,7 +94,7 @@ const Exam: React.FC = () => {
                 <label className="group flex items-center p-4 bg-primary-container text-white rounded-xl cursor-pointer transition-all border-2 border-primary active:scale-[0.98]">
                   <div className="relative flex items-center justify-center w-6 h-6 bg-white rounded transition-colors">
                     <input type="checkbox" defaultChecked className="absolute opacity-0 w-full h-full cursor-pointer" />
-                    <span className="material-symbols-outlined text-primary text-lg">check</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-primary text-lg">check</span>
                   </div>
                   <span className="ml-4 text-sm font-bold">Elevate the head of the bed to high-Fowler's position.</span>
                 </label>
@@ -103,7 +103,7 @@ const Exam: React.FC = () => {
                 <label className="group flex items-center p-4 bg-primary-container text-white rounded-xl cursor-pointer transition-all border-2 border-primary active:scale-[0.98]">
                   <div className="relative flex items-center justify-center w-6 h-6 bg-white rounded transition-colors">
                     <input type="checkbox" defaultChecked className="absolute opacity-0 w-full h-full cursor-pointer" />
-                    <span className="material-symbols-outlined text-primary text-lg">check</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-primary text-lg">check</span>
                   </div>
                   <span className="ml-4 text-sm font-bold">Monitor strict intake and output every hour.</span>
                 </label>
@@ -112,7 +112,7 @@ const Exam: React.FC = () => {
                 <label className="group flex items-center p-4 bg-surface-container-lowest rounded-xl cursor-pointer hover:bg-white transition-all border-2 border-transparent active:scale-[0.98]">
                   <div className="relative flex items-center justify-center w-6 h-6 border-2 border-outline-variant rounded group-hover:border-primary transition-colors">
                     <input type="checkbox" className="absolute opacity-0 w-full h-full cursor-pointer" />
-                    <span className="material-symbols-outlined text-primary text-lg hidden">check</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-primary text-lg hidden">check</span>
                   </div>
                   <span className="ml-4 text-sm font-medium text-on-surface">Encourage the client to increase oral fluid intake.</span>
                 </label>
@@ -121,7 +121,7 @@ const Exam: React.FC = () => {
                 <label className="group flex items-center p-4 bg-primary-container text-white rounded-xl cursor-pointer transition-all border-2 border-primary active:scale-[0.98]">
                   <div className="relative flex items-center justify-center w-6 h-6 bg-white rounded transition-colors">
                     <input type="checkbox" defaultChecked className="absolute opacity-0 w-full h-full cursor-pointer" />
-                    <span className="material-symbols-outlined text-primary text-lg">check</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-primary text-lg">check</span>
                   </div>
                   <span className="ml-4 text-sm font-bold">Apply oxygen via nasal cannula as titrated to SaO2.</span>
                 </label>
@@ -130,7 +130,7 @@ const Exam: React.FC = () => {
 
             {/* Accessibility Tip */}
             <div className="p-4 flex gap-3 text-slate-400">
-              <span className="material-symbols-outlined text-sm">info</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-sm">info</span>
               <p className="text-[11px] font-medium leading-tight">Review all options carefully. SATA questions require identifying every correct intervention mentioned in the clinical guideline.</p>
             </div>
           </aside>
@@ -142,7 +142,7 @@ const Exam: React.FC = () => {
         {/* Left: Navigation */}
         <div className="flex items-center gap-6">
           <button className="flex flex-col items-center justify-center text-slate-300 dark:text-slate-600 p-2 cursor-not-allowed transition-all opacity-50" disabled>
-            <span className="material-symbols-outlined mb-1">arrow_back</span>
+            <span aria-hidden="true" className="material-symbols-outlined mb-1">arrow_back</span>
             <span className="font-sans text-[10px] uppercase font-bold tracking-widest">Previous</span>
           </button>
 
@@ -171,14 +171,14 @@ const Exam: React.FC = () => {
 
           <Link to="/exam/results" className="flex items-center gap-3 bg-gradient-to-br from-primary to-primary-container text-white rounded-full px-10 py-4 shadow-lg shadow-blue-200 transition-all hover:shadow-xl active:scale-95 group">
             <span className="font-sans text-xs uppercase font-bold tracking-widest">Submit Answer</span>
-            <span className="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">check_circle</span>
+            <span aria-hidden="true" className="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">check_circle</span>
           </Link>
         </div>
       </footer>
 
       {/* Decorative Clinical Element */}
       <div className="fixed top-1/2 -right-24 -translate-y-1/2 opacity-[0.03] pointer-events-none select-none">
-        <span className="material-symbols-outlined text-[400px]">monitor_heart</span>
+        <span aria-hidden="true" className="material-symbols-outlined text-[400px]">monitor_heart</span>
       </div>
     </div>
   );

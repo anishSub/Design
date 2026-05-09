@@ -18,8 +18,8 @@ const Dashboard: React.FC = () => {
             </nav>
           </div>
           <div className="flex items-center gap-4">
-            <button className="p-2 hover:bg-blue-50/50 rounded-lg transition-all">
-              <span className="material-symbols-outlined text-slate-600">notifications</span>
+            <button className="p-2 hover:bg-blue-50/50 rounded-lg transition-all focus-visible:ring-2 focus-visible:ring-primary outline-none" aria-label="Notifications" title="Notifications">
+              <span aria-hidden="true" className="material-symbols-outlined text-slate-600">notifications</span>
             </button>
             <Link to="/profile">
               <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzWk0Mq0CY-FuHO6OZRLw8vAnNkD3drsG_4W3TVNSxmiJszbXUs4qSGqhACRGmjht1OWoO5Cdm-bRCo4j3UKmQxzJjAS1CBK3H1QUJknwVEUoKwctfNhriC6m1FI_mPwBMzu3hKkHKOXW5HYRrVKGxNQGarCZJzzJDeh_DVgHpqtT5XMPo8PpBEK30NXHfF0c4eL3OKfRBqJPSV_qVOFK2u9uTwrqBa6dqJQWq163tYp8_qD2u6WkbT1cI7d-gUiRUzAu1CYvrsLxJ" alt="User Profile Avatar" data-alt="professional portrait of a confident female medical doctor in a clean white coat in a bright clinical setting" className="w-10 h-10 rounded-full object-cover ring-2 ring-primary-container/20" />
@@ -36,23 +36,23 @@ const Dashboard: React.FC = () => {
         </div>
         <nav className="flex flex-col gap-1">
           <Link to="/dashboard" className="flex items-center gap-3 p-3 bg-blue-100 text-blue-800 rounded-xl mx-2 hover:translate-x-1 transition-transform tap-highlight-transparent">
-            <span className="material-symbols-outlined">home</span>
+            <span aria-hidden="true" className="material-symbols-outlined">home</span>
             <span className="text-sm font-medium">Home</span>
           </Link>
           <a href="#" className="flex items-center gap-3 p-3 text-slate-500 hover:bg-slate-200/50 mx-2 rounded-xl hover:translate-x-1 transition-transform tap-highlight-transparent">
-            <span className="material-symbols-outlined">style</span>
+            <span aria-hidden="true" className="material-symbols-outlined">style</span>
             <span className="text-sm font-medium">Flashcards</span>
           </a>
           <Link to="/profile" className="flex items-center gap-3 p-3 text-slate-500 hover:bg-slate-200/50 mx-2 rounded-xl hover:translate-x-1 transition-transform tap-highlight-transparent">
-            <span className="material-symbols-outlined">analytics</span>
+            <span aria-hidden="true" className="material-symbols-outlined">analytics</span>
             <span className="text-sm font-medium">Performance</span>
           </Link>
           <Link to="/profile" className="flex items-center gap-3 p-3 text-slate-500 hover:bg-slate-200/50 mx-2 rounded-xl hover:translate-x-1 transition-transform tap-highlight-transparent">
-            <span className="material-symbols-outlined">settings</span>
+            <span aria-hidden="true" className="material-symbols-outlined">settings</span>
             <span className="text-sm font-medium">Settings</span>
           </Link>
           <a href="#" className="flex items-center gap-3 p-3 text-slate-500 hover:bg-slate-200/50 mx-2 rounded-xl hover:translate-x-1 transition-transform tap-highlight-transparent">
-            <span className="material-symbols-outlined">help</span>
+            <span aria-hidden="true" className="material-symbols-outlined">help</span>
             <span className="text-sm font-medium">Help</span>
           </a>
         </nav>
@@ -73,7 +73,7 @@ const Dashboard: React.FC = () => {
           </div>
           {/* Decorative Medical Graphic */}
           <div className="absolute right-0 top-0 h-full w-1/3 opacity-10 pointer-events-none flex items-center justify-center">
-            <span className="material-symbols-outlined text-[15rem]">medical_services</span>
+            <span aria-hidden="true" className="material-symbols-outlined text-[15rem]">medical_services</span>
           </div>
         </section>
 
@@ -81,7 +81,7 @@ const Dashboard: React.FC = () => {
         <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           <div className="bg-surface-container-lowest p-6 rounded-full shadow-[0_32px_32px_rgba(10,29,43,0.06)] flex items-center gap-4 transition-transform hover:-translate-y-1">
             <div className="w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center">
-              <span className="material-symbols-outlined text-orange-600" style={{ fontVariationSettings: "'FILL' 1" }}>fireplace</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-orange-600" style={{ fontVariationSettings: "'FILL' 1" }}>fireplace</span>
             </div>
             <div>
               <p className="text-xs font-semibold text-slate-500 uppercase tracking-widest">Study Streak</p>
@@ -90,7 +90,7 @@ const Dashboard: React.FC = () => {
           </div>
           <div className="bg-surface-container-lowest p-6 rounded-full shadow-[0_32px_32px_rgba(10,29,43,0.06)] flex items-center gap-4 transition-transform hover:-translate-y-1">
             <div className="w-12 h-12 rounded-full bg-yellow-100 flex items-center justify-center">
-              <span className="material-symbols-outlined text-yellow-600" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-yellow-600" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
             </div>
             <div>
               <p className="text-xs font-semibold text-slate-500 uppercase tracking-widest">Total Points</p>
@@ -99,7 +99,7 @@ const Dashboard: React.FC = () => {
           </div>
           <div className="bg-surface-container-lowest p-6 rounded-full shadow-[0_32px_32px_rgba(10,29,43,0.06)] flex items-center gap-4 transition-transform hover:-translate-y-1">
             <div className="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center">
-              <span className="material-symbols-outlined text-blue-600" style={{ fontVariationSettings: "'FILL' 1" }}>trophy</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-blue-600" style={{ fontVariationSettings: "'FILL' 1" }}>trophy</span>
             </div>
             <div>
               <p className="text-xs font-semibold text-slate-500 uppercase tracking-widest">Level</p>
@@ -108,7 +108,7 @@ const Dashboard: React.FC = () => {
           </div>
           <div className="bg-surface-container-lowest p-6 rounded-full shadow-[0_32px_32px_rgba(10,29,43,0.06)] flex items-center gap-4 transition-transform hover:-translate-y-1">
             <div className="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center">
-              <span className="material-symbols-outlined text-green-600" style={{ fontVariationSettings: "'FILL' 1" }}>assignment</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-green-600" style={{ fontVariationSettings: "'FILL' 1" }}>assignment</span>
             </div>
             <div>
               <p className="text-xs font-semibold text-slate-500 uppercase tracking-widest">Exams Taken</p>
@@ -121,8 +121,8 @@ const Dashboard: React.FC = () => {
         <section className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           <Link to="/exam" className="group bg-gradient-to-r from-primary to-primary-container p-8 rounded-lg text-left text-on-primary shadow-lg transition-all hover:scale-[1.02] block">
             <div className="flex justify-between items-start mb-4">
-              <span className="material-symbols-outlined text-4xl">stethoscope</span>
-              <span className="material-symbols-outlined opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-4xl">stethoscope</span>
+              <span aria-hidden="true" className="material-symbols-outlined opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
             </div>
             <h3 className="text-2xl font-bold mb-1">Start Adaptive Exam</h3>
             <p className="text-sm opacity-80">Personalized testing based on your current skill level.</p>
@@ -130,9 +130,9 @@ const Dashboard: React.FC = () => {
           <Link to="/practice" className="group bg-surface-container-lowest p-8 rounded-lg text-left border-2 border-transparent hover:border-primary/20 shadow-sm transition-all hover:scale-[1.02] block">
             <div className="flex justify-between items-start mb-4">
               <div className="w-12 h-12 rounded-full bg-secondary-container/30 flex items-center justify-center">
-                <span className="material-symbols-outlined text-secondary">list_alt</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-secondary">list_alt</span>
               </div>
-              <span className="material-symbols-outlined text-slate-300 group-hover:text-primary transition-colors">arrow_forward</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-slate-300 group-hover:text-primary transition-colors">arrow_forward</span>
             </div>
             <h3 className="text-2xl font-bold text-on-surface mb-1">Practice by Category</h3>
             <p className="text-sm text-on-surface-variant">Focus on specific clinical areas and nursing concepts.</p>
@@ -140,9 +140,9 @@ const Dashboard: React.FC = () => {
           <Link to="/planner" className="group bg-surface-container-lowest p-8 rounded-lg text-left border-2 border-transparent hover:border-primary/20 shadow-sm transition-all hover:scale-[1.02] block">
             <div className="flex justify-between items-start mb-4">
               <div className="w-12 h-12 rounded-full bg-secondary-container/30 flex items-center justify-center">
-                <span className="material-symbols-outlined text-secondary">calendar_today</span>
+                <span aria-hidden="true" className="material-symbols-outlined text-secondary">calendar_today</span>
               </div>
-              <span className="material-symbols-outlined text-slate-300 group-hover:text-primary transition-colors">arrow_forward</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-slate-300 group-hover:text-primary transition-colors">arrow_forward</span>
             </div>
             <h3 className="text-2xl font-bold text-on-surface mb-1">Study Planner</h3>
             <p className="text-sm text-on-surface-variant">Manage your roadmap to NCLEX certification success.</p>
@@ -162,7 +162,7 @@ const Dashboard: React.FC = () => {
                 {/* Item 1 */}
                 <div className="mb-8 relative">
                   <span className="absolute -left-[2.15rem] top-0 w-8 h-8 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center ring-4 ring-white">
-                    <span className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'wght' 700" }}>check</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-sm" style={{ fontVariationSettings: "'wght' 700" }}>check</span>
                   </span>
                   <div className="flex flex-col">
                     <span className="text-xs text-slate-500 font-medium">Today, 10:45 AM</span>
@@ -173,7 +173,7 @@ const Dashboard: React.FC = () => {
                 {/* Item 2 */}
                 <div className="mb-8 relative">
                   <span className="absolute -left-[2.15rem] top-0 w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center ring-4 ring-white">
-                    <span className="material-symbols-outlined text-sm">menu_book</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-sm">menu_book</span>
                   </span>
                   <div className="flex flex-col">
                     <span className="text-xs text-slate-500 font-medium">Yesterday, 4:12 PM</span>
@@ -184,7 +184,7 @@ const Dashboard: React.FC = () => {
                 {/* Item 3 */}
                 <div className="relative">
                   <span className="absolute -left-[2.15rem] top-0 w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center ring-4 ring-white">
-                    <span className="material-symbols-outlined text-sm">military_tech</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-sm">military_tech</span>
                   </span>
                   <div className="flex flex-col">
                     <span className="text-xs text-slate-500 font-medium">2 days ago</span>
@@ -209,7 +209,7 @@ const Dashboard: React.FC = () => {
                 <div>
                   <div className="flex justify-between items-start mb-6">
                     <div className="w-12 h-12 rounded-full bg-error-container/50 flex items-center justify-center">
-                      <span className="material-symbols-outlined text-error">medication</span>
+                      <span aria-hidden="true" className="material-symbols-outlined text-error">medication</span>
                     </div>
                     <span className="text-xs font-bold text-error uppercase tracking-tighter">Priority: High</span>
                   </div>
@@ -220,7 +220,7 @@ const Dashboard: React.FC = () => {
                   <span className="text-xs font-semibold text-slate-500">20 Questions • 15 Mins</span>
                   <Link to="/practice" className="text-primary font-bold flex items-center gap-1 group">
                     Start Now
-                    <span className="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">play_arrow</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">play_arrow</span>
                   </Link>
                 </div>
               </div>
@@ -229,7 +229,7 @@ const Dashboard: React.FC = () => {
                 <div>
                   <div className="flex justify-between items-start mb-6">
                     <div className="w-12 h-12 rounded-full bg-secondary-container/50 flex items-center justify-center">
-                      <span className="material-symbols-outlined text-secondary">baby_changing_station</span>
+                      <span aria-hidden="true" className="material-symbols-outlined text-secondary">baby_changing_station</span>
                     </div>
                     <span className="text-xs font-bold text-secondary uppercase tracking-tighter">Priority: Medium</span>
                   </div>
@@ -240,7 +240,7 @@ const Dashboard: React.FC = () => {
                   <span className="text-xs font-semibold text-slate-500">15 Questions • 12 Mins</span>
                   <Link to="/practice" className="text-primary font-bold flex items-center gap-1 group">
                     Start Now
-                    <span className="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">play_arrow</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">play_arrow</span>
                   </Link>
                 </div>
               </div>
@@ -280,23 +280,23 @@ const Dashboard: React.FC = () => {
       {/* BottomNavBar (Mobile Only) */}
       <nav className="md:hidden fixed bottom-0 left-0 w-full bg-white/90 backdrop-blur-lg flex items-center justify-around py-4 z-50 shadow-[0_-4px_10px_rgba(0,0,0,0.05)] px-4">
         <Link to="/dashboard" className="flex flex-col items-center gap-1 text-primary">
-          <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>home</span>
+          <span aria-hidden="true" className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>home</span>
           <span className="text-[10px] font-bold uppercase tracking-tighter">Home</span>
         </Link>
         <Link to="/exam" className="flex flex-col items-center gap-1 text-slate-400">
-          <span className="material-symbols-outlined">quiz</span>
+          <span aria-hidden="true" className="material-symbols-outlined">quiz</span>
           <span className="text-[10px] font-bold uppercase tracking-tighter">Exam</span>
         </Link>
         <Link to="/practice" className="flex flex-col items-center gap-1 text-slate-400">
-          <span className="material-symbols-outlined">menu_book</span>
+          <span aria-hidden="true" className="material-symbols-outlined">menu_book</span>
           <span className="text-[10px] font-bold uppercase tracking-tighter">Study</span>
         </Link>
         <Link to="/profile" className="flex flex-col items-center gap-1 text-slate-400">
-          <span className="material-symbols-outlined">bar_chart</span>
+          <span aria-hidden="true" className="material-symbols-outlined">bar_chart</span>
           <span className="text-[10px] font-bold uppercase tracking-tighter">Stats</span>
         </Link>
         <Link to="/profile" className="flex flex-col items-center gap-1 text-slate-400">
-          <span className="material-symbols-outlined">person</span>
+          <span aria-hidden="true" className="material-symbols-outlined">person</span>
           <span className="text-[10px] font-bold uppercase tracking-tighter">Profile</span>
         </Link>
       </nav>

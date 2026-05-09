@@ -16,11 +16,11 @@ const Home: React.FC = () => {
             <Link to="/leaderboard" className="text-slate-600 dark:text-slate-400 hover:text-blue-800 dark:hover:text-blue-200 transition-colors">Leaderboard</Link>
           </div>
           <div className="flex items-center space-x-4">
-            <button className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/20 rounded-lg active:scale-95 transition-transform duration-200">
-              <span className="material-symbols-outlined text-blue-900 dark:text-blue-400">notifications</span>
+            <button className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/20 rounded-lg active:scale-95 transition-transform duration-200 focus-visible:ring-2 focus-visible:ring-primary outline-none" aria-label="Notifications" title="Notifications">
+              <span aria-hidden="true" className="material-symbols-outlined text-blue-900 dark:text-blue-400">notifications</span>
             </button>
             <Link to="/login" className="p-2 hover:bg-blue-50/50 dark:hover:bg-blue-900/20 rounded-lg active:scale-95 transition-transform duration-200">
-              <span className="material-symbols-outlined text-blue-900 dark:text-blue-400">account_circle</span>
+              <span aria-hidden="true" className="material-symbols-outlined text-blue-900 dark:text-blue-400">account_circle</span>
             </Link>
           </div>
         </nav>
@@ -56,13 +56,13 @@ const Home: React.FC = () => {
               {/* Main Hero Visual */}
               <div className="relative w-72 h-72 md:w-[480px] md:h-[480px] rounded-full bg-white/40 border border-white/60 backdrop-blur-sm shadow-2xl flex items-center justify-center p-12">
                 <div className="w-full h-full rounded-full bg-primary-container/5 flex items-center justify-center">
-                  <span className="material-symbols-outlined text-[120px] md:text-[200px] text-primary" style={{ fontVariationSettings: "'FILL' 1" }}>laptop_mac</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-[120px] md:text-[200px] text-primary" style={{ fontVariationSettings: "'FILL' 1" }}>laptop_mac</span>
                 </div>
 
                 {/* Floating Badges */}
                 <div className="absolute -top-4 right-0 bg-white p-4 rounded-2xl shadow-xl flex items-center gap-3 animate-bounce shadow-blue-900/10">
                   <div className="w-10 h-10 rounded-full bg-tertiary/10 flex items-center justify-center">
-                    <span className="material-symbols-outlined text-tertiary">verified</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-tertiary">verified</span>
                   </div>
                   <div>
                     <p className="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Success Rate</p>
@@ -72,7 +72,7 @@ const Home: React.FC = () => {
 
                 <div className="absolute bottom-8 -left-8 bg-white p-4 rounded-2xl shadow-xl flex items-center gap-3 shadow-blue-900/10">
                   <div className="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center">
-                    <span className="material-symbols-outlined text-secondary">clinical_notes</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-secondary">clinical_notes</span>
                   </div>
                   <div>
                     <p className="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Clinical Cases</p>
@@ -96,7 +96,7 @@ const Home: React.FC = () => {
               {/* Feature 1 */}
               <div className="bg-surface-container-lowest p-8 rounded-lg shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group">
                 <div className="w-14 h-14 rounded-2xl bg-surface-container flex items-center justify-center mb-6 group-hover:bg-primary-container transition-colors">
-                  <span className="material-symbols-outlined text-secondary group-hover:text-white">bar_chart</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-secondary group-hover:text-white">bar_chart</span>
                 </div>
                 <h3 className="text-xl font-bold text-primary mb-3">Adaptive Testing</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">Our AI-driven CAT engine adjusts difficulty in real-time based on your performance, mimicking the actual NCLEX exam logic.</p>
@@ -105,7 +105,7 @@ const Home: React.FC = () => {
               {/* Feature 2 */}
               <div className="bg-surface-container-lowest p-8 rounded-lg shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group">
                 <div className="w-14 h-14 rounded-2xl bg-surface-container flex items-center justify-center mb-6 group-hover:bg-primary-container transition-colors">
-                  <span className="material-symbols-outlined text-secondary group-hover:text-white">assignment</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-secondary group-hover:text-white">assignment</span>
                 </div>
                 <h3 className="text-xl font-bold text-primary mb-3">Next-Gen Questions</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">Master the new NGN item types: case studies, drag-and-drop, and trend questions with expert rationales for every answer.</p>
@@ -114,7 +114,7 @@ const Home: React.FC = () => {
               {/* Feature 3 */}
               <div className="bg-surface-container-lowest p-8 rounded-lg shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group">
                 <div className="w-14 h-14 rounded-2xl bg-surface-container flex items-center justify-center mb-6 group-hover:bg-primary-container transition-colors">
-                  <span className="material-symbols-outlined text-secondary group-hover:text-white">trophy</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-secondary group-hover:text-white">trophy</span>
                 </div>
                 <h3 className="text-xl font-bold text-primary mb-3">Performance Tracking</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">Visualize your progress across all clinical areas. Identify weak points with granular data analysis and percentile rankings.</p>
@@ -123,7 +123,7 @@ const Home: React.FC = () => {
               {/* Feature 4 */}
               <div className="bg-surface-container-lowest p-8 rounded-lg shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group">
                 <div className="w-14 h-14 rounded-2xl bg-surface-container flex items-center justify-center mb-6 group-hover:bg-primary-container transition-colors">
-                  <span className="material-symbols-outlined text-secondary group-hover:text-white">menu_book</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-secondary group-hover:text-white">menu_book</span>
                 </div>
                 <h3 className="text-xl font-bold text-primary mb-3">Clinical Scenarios</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">Immerse yourself in high-fidelity clinical scenarios that require critical thinking and prioritization skills needed for nursing.</p>
@@ -132,7 +132,7 @@ const Home: React.FC = () => {
               {/* Feature 5 */}
               <div className="bg-surface-container-lowest p-8 rounded-lg shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group">
                 <div className="w-14 h-14 rounded-2xl bg-surface-container flex items-center justify-center mb-6 group-hover:bg-primary-container transition-colors">
-                  <span className="material-symbols-outlined text-secondary group-hover:text-white">schedule</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-secondary group-hover:text-white">schedule</span>
                 </div>
                 <h3 className="text-xl font-bold text-primary mb-3">Timed Practice</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">Build your stamina with full-length timed exams. Learn to manage your pace while maintaining clinical accuracy under pressure.</p>
@@ -141,7 +141,7 @@ const Home: React.FC = () => {
               {/* Feature 6 */}
               <div className="bg-surface-container-lowest p-8 rounded-lg shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group">
                 <div className="w-14 h-14 rounded-2xl bg-surface-container flex items-center justify-center mb-6 group-hover:bg-primary-container transition-colors">
-                  <span className="material-symbols-outlined text-secondary group-hover:text-white">description</span>
+                  <span aria-hidden="true" className="material-symbols-outlined text-secondary group-hover:text-white">description</span>
                 </div>
                 <h3 className="text-xl font-bold text-primary mb-3">PDF Reports</h3>
                 <p className="text-sm text-on-surface-variant leading-relaxed">Generate comprehensive study reports. Track your historical data and print summaries for institutional or individual review.</p>
@@ -170,9 +170,9 @@ const Home: React.FC = () => {
                   <span className="text-slate-400 font-medium">/forever</span>
                 </div>
                 <ul className="space-y-4 mb-10 text-sm font-medium text-on-surface-variant">
-                  <li className="flex items-center gap-3"><span className="material-symbols-outlined text-tertiary text-lg">check_circle</span> 50 CAT Simulation Items</li>
-                  <li className="flex items-center gap-3"><span className="material-symbols-outlined text-tertiary text-lg">check_circle</span> Basic Performance Analytics</li>
-                  <li className="flex items-center gap-3"><span className="material-symbols-outlined text-tertiary text-lg">check_circle</span> Community Support Access</li>
+                  <li className="flex items-center gap-3"><span aria-hidden="true" className="material-symbols-outlined text-tertiary text-lg">check_circle</span> 50 CAT Simulation Items</li>
+                  <li className="flex items-center gap-3"><span aria-hidden="true" className="material-symbols-outlined text-tertiary text-lg">check_circle</span> Basic Performance Analytics</li>
+                  <li className="flex items-center gap-3"><span aria-hidden="true" className="material-symbols-outlined text-tertiary text-lg">check_circle</span> Community Support Access</li>
                 </ul>
                 <button className="w-full py-4 rounded-full border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all">Start Now</button>
               </div>
@@ -188,10 +188,10 @@ const Home: React.FC = () => {
                   <span className="text-slate-400 font-medium">/term</span>
                 </div>
                 <ul className="space-y-4 mb-10 text-sm font-medium text-on-surface-variant">
-                  <li className="flex items-center gap-3"><span className="material-symbols-outlined text-tertiary text-lg">check_circle</span> Unlimited CAT Simulations</li>
-                  <li className="flex items-center gap-3"><span className="material-symbols-outlined text-tertiary text-lg">check_circle</span> Full NGN Case Study Library</li>
-                  <li className="flex items-center gap-3"><span className="material-symbols-outlined text-tertiary text-lg">check_circle</span> Advanced Predictive Reporting</li>
-                  <li className="flex items-center gap-3"><span className="material-symbols-outlined text-tertiary text-lg">check_circle</span> 24/7 Clinical Expert Mentoring</li>
+                  <li className="flex items-center gap-3"><span aria-hidden="true" className="material-symbols-outlined text-tertiary text-lg">check_circle</span> Unlimited CAT Simulations</li>
+                  <li className="flex items-center gap-3"><span aria-hidden="true" className="material-symbols-outlined text-tertiary text-lg">check_circle</span> Full NGN Case Study Library</li>
+                  <li className="flex items-center gap-3"><span aria-hidden="true" className="material-symbols-outlined text-tertiary text-lg">check_circle</span> Advanced Predictive Reporting</li>
+                  <li className="flex items-center gap-3"><span aria-hidden="true" className="material-symbols-outlined text-tertiary text-lg">check_circle</span> 24/7 Clinical Expert Mentoring</li>
                 </ul>
                 <Link to="/pricing" className="block text-center w-full py-4 rounded-full bg-primary text-white font-bold hover:bg-primary-container transition-all shadow-lg shadow-primary/20">Upgrade to Pro</Link>
               </div>
@@ -208,27 +208,27 @@ const Home: React.FC = () => {
         </div>
         <div className="flex-grow space-y-1">
           <Link to="/dashboard" className="flex items-center gap-4 bg-blue-100 dark:bg-blue-900/40 text-blue-800 dark:text-blue-200 rounded-xl px-4 py-3 font-sans text-sm font-semibold active:translate-x-1 transition-transform">
-            <span className="material-symbols-outlined">dashboard</span> Dashboard
+            <span aria-hidden="true" className="material-symbols-outlined">dashboard</span> Dashboard
           </Link>
           <Link to="/exam" className="flex items-center gap-4 text-slate-500 dark:text-slate-400 px-4 py-3 hover:text-blue-700 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all font-sans text-sm font-semibold">
-            <span className="material-symbols-outlined">quiz</span> Exam
+            <span aria-hidden="true" className="material-symbols-outlined">quiz</span> Exam
           </Link>
           <Link to="/practice" className="flex items-center gap-4 text-slate-500 dark:text-slate-400 px-4 py-3 hover:text-blue-700 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all font-sans text-sm font-semibold">
-            <span className="material-symbols-outlined">menu_book</span> Practice
+            <span aria-hidden="true" className="material-symbols-outlined">menu_book</span> Practice
           </Link>
           <Link to="/planner" className="flex items-center gap-4 text-slate-500 dark:text-slate-400 px-4 py-3 hover:text-blue-700 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all font-sans text-sm font-semibold">
-            <span className="material-symbols-outlined">calendar_today</span> Planner
+            <span aria-hidden="true" className="material-symbols-outlined">calendar_today</span> Planner
           </Link>
           <Link to="/leaderboard" className="flex items-center gap-4 text-slate-500 dark:text-slate-400 px-4 py-3 hover:text-blue-700 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all font-sans text-sm font-semibold">
-            <span className="material-symbols-outlined">leaderboard</span> Leaderboard
+            <span aria-hidden="true" className="material-symbols-outlined">leaderboard</span> Leaderboard
           </Link>
         </div>
         <div className="pt-4 border-t border-slate-200 dark:border-slate-800 space-y-1">
           <Link to="/profile" className="flex items-center gap-4 text-slate-500 dark:text-slate-400 px-4 py-3 hover:text-blue-700 transition-all font-sans text-sm font-semibold">
-            <span className="material-symbols-outlined">settings</span> Settings
+            <span aria-hidden="true" className="material-symbols-outlined">settings</span> Settings
           </Link>
           <button className="w-full flex items-center gap-4 text-slate-500 dark:text-slate-400 px-4 py-3 hover:text-blue-700 transition-all font-sans text-sm font-semibold">
-            <span className="material-symbols-outlined">help</span> Support
+            <span aria-hidden="true" className="material-symbols-outlined">help</span> Support
           </button>
         </div>
       </aside>
@@ -236,23 +236,23 @@ const Home: React.FC = () => {
       {/* BottomNavBar (Mobile Only) */}
       <nav className="fixed bottom-0 left-0 w-full z-50 flex justify-around items-end px-4 pb-6 pt-2 lg:hidden bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl shadow-[0_-8px_30px_rgb(0,0,0,0.04)] rounded-t-[2.5rem] no-border tonal-layering">
         <Link to="/" className="flex flex-col items-center justify-center bg-blue-600 dark:bg-blue-500 text-white rounded-2xl px-5 py-2 mb-1 tap-highlight-transparent transition-all duration-300 ease-out">
-          <span className="material-symbols-outlined">home</span>
+          <span aria-hidden="true" className="material-symbols-outlined">home</span>
           <span className="text-[10px] font-bold uppercase tracking-wider">Home</span>
         </Link>
         <Link to="/exam" className="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2">
-          <span className="material-symbols-outlined">edit_note</span>
+          <span aria-hidden="true" className="material-symbols-outlined">edit_note</span>
           <span className="text-[10px] font-bold uppercase tracking-wider">Exam</span>
         </Link>
         <Link to="/practice" className="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2">
-          <span className="material-symbols-outlined">history_edu</span>
+          <span aria-hidden="true" className="material-symbols-outlined">history_edu</span>
           <span className="text-[10px] font-bold uppercase tracking-wider">Practice</span>
         </Link>
         <Link to="/planner" className="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2">
-          <span className="material-symbols-outlined">event_note</span>
+          <span aria-hidden="true" className="material-symbols-outlined">event_note</span>
           <span className="text-[10px] font-bold uppercase tracking-wider">Planner</span>
         </Link>
         <Link to="/profile" className="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2">
-          <span className="material-symbols-outlined">person</span>
+          <span aria-hidden="true" className="material-symbols-outlined">person</span>
           <span className="text-[10px] font-bold uppercase tracking-wider">Profile</span>
         </Link>
       </nav>
@@ -272,10 +272,10 @@ const Home: React.FC = () => {
           </div>
           <div className="flex gap-4">
             <a href="#" className="w-8 h-8 rounded-full bg-slate-900 flex items-center justify-center text-blue-400 opacity-80 hover:opacity-100 transition-all">
-              <span className="material-symbols-outlined !text-sm">share</span>
+              <span aria-hidden="true" className="material-symbols-outlined !text-sm">share</span>
             </a>
             <a href="#" className="w-8 h-8 rounded-full bg-slate-900 flex items-center justify-center text-blue-400 opacity-80 hover:opacity-100 transition-all">
-              <span className="material-symbols-outlined !text-sm">forum</span>
+              <span aria-hidden="true" className="material-symbols-outlined !text-sm">forum</span>
             </a>
           </div>
         </div>
