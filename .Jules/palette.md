@@ -1,0 +1,3 @@
+## 2024-05-10 - Adding Accessibility to Material Symbols
+**Learning:** Material Symbols are often used directly as text inside `span` elements (e.g. `notifications`). If these are placed inside interactive elements like buttons without proper ARIA attributes, screen readers will read the literal text of the icon (e.g. "notifications") rather than the intended action. Furthermore, interactive elements frequently lack explicit focus indicators.
+**Action:** Always add `aria-hidden="true"` to the `span` containing the Material Symbol, and provide an explicit `aria-label` and `title` on the parent interactive element. Ensure the parent element also has explicit keyboard focus states using utility classes like `focus-visible:ring-2 focus-visible:ring-primary outline-none`.
