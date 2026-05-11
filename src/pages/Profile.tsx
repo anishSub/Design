@@ -94,20 +94,20 @@ const Profile: React.FC = () => {
               <form className="space-y-8">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">First Name</label>
-                    <input type="text" defaultValue="Sarah" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="first-name" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">First Name</label>
+                    <input id="first-name" type="text" defaultValue="Sarah" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Last Name</label>
-                    <input type="text" defaultValue="Jenkins" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="last-name" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Last Name</label>
+                    <input id="last-name" type="text" defaultValue="Jenkins" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Email Address</label>
-                    <input type="email" defaultValue="s.jenkins@clinicalux.org" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="email-address" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Email Address</label>
+                    <input id="email-address" type="email" defaultValue="s.jenkins@clinicalux.org" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Phone Number</label>
-                    <input type="tel" defaultValue="+1 (555) 902-3412" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="phone-number" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Phone Number</label>
+                    <input id="phone-number" type="tel" defaultValue="+1 (555) 902-3412" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                 </div>
 
@@ -117,9 +117,9 @@ const Profile: React.FC = () => {
                     Change Password
                   </h4>
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <input type="password" placeholder="Current Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
-                    <input type="password" placeholder="New Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
-                    <input type="password" placeholder="Confirm Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <input type="password" aria-label="Current Password" placeholder="Current Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <input type="password" aria-label="New Password" placeholder="New Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <input type="password" aria-label="Confirm New Password" placeholder="Confirm Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                 </div>
 
