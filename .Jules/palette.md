@@ -1,0 +1,3 @@
+## 2024-05-24 - Navigation Accessibility Pattern
+**Learning:** Found a pattern of missing skip links and unlabelled icon-only navigation elements (e.g. notifications bell) in the Dashboard header. Screen reader users would have to navigate through the entire complex header/sidebar on every visit before reaching the main content. Also, missing ARIA labels on icons lead to opaque navigation for AT users.
+**Action:** Implemented a reusable pattern: an absolute-positioned "Skip to main content" link that appears on focus, bound to a focusable `<main id="main-content" tabIndex={-1}>` wrapper. Also strictly applied `aria-label` to interactive wrappers and `aria-hidden="true"` to inner Material Symbols to prevent redundant or confusing screen reader announcements.
