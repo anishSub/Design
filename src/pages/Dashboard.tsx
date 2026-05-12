@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 const Dashboard: React.FC = () => {
   return (
     <div className="bg-[#D6F3F4] text-on-surface min-h-screen selection:bg-primary-container selection:text-on-primary-container">
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-primary text-on-primary px-4 py-2 z-[100] rounded-md font-bold outline-none focus-visible:ring-2 focus-visible:ring-primary">Skip to main content</a>
       {/* TopNavBar */}
       <header className="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md shadow-sm font-sans antialiased tracking-tight">
         <div className="flex items-center justify-between px-6 h-16 w-full max-w-screen-2xl mx-auto">
@@ -18,10 +19,10 @@ const Dashboard: React.FC = () => {
             </nav>
           </div>
           <div className="flex items-center gap-4">
-            <button className="p-2 hover:bg-blue-50/50 rounded-lg transition-all">
-              <span className="material-symbols-outlined text-slate-600">notifications</span>
+            <button aria-label="Notifications" title="Notifications" className="p-2 hover:bg-blue-50/50 rounded-lg transition-all focus-visible:ring-2 focus-visible:ring-primary outline-none">
+              <span className="material-symbols-outlined text-slate-600" aria-hidden="true">notifications</span>
             </button>
-            <Link to="/profile">
+            <Link to="/profile" aria-label="User Profile" title="User Profile" className="focus-visible:ring-2 focus-visible:ring-primary outline-none rounded-full inline-block">
               <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzWk0Mq0CY-FuHO6OZRLw8vAnNkD3drsG_4W3TVNSxmiJszbXUs4qSGqhACRGmjht1OWoO5Cdm-bRCo4j3UKmQxzJjAS1CBK3H1QUJknwVEUoKwctfNhriC6m1FI_mPwBMzu3hKkHKOXW5HYRrVKGxNQGarCZJzzJDeh_DVgHpqtT5XMPo8PpBEK30NXHfF0c4eL3OKfRBqJPSV_qVOFK2u9uTwrqBa6dqJQWq163tYp8_qD2u6WkbT1cI7d-gUiRUzAu1CYvrsLxJ" alt="User Profile Avatar" data-alt="professional portrait of a confident female medical doctor in a clean white coat in a bright clinical setting" className="w-10 h-10 rounded-full object-cover ring-2 ring-primary-container/20" />
             </Link>
           </div>
@@ -64,7 +65,7 @@ const Dashboard: React.FC = () => {
       </aside>
 
       {/* Main Content */}
-      <main className="pt-24 pb-12 md:pl-72 px-6 max-w-7xl mx-auto space-y-10 relative z-10">
+      <main id="main-content" tabIndex={-1} className="pt-24 pb-12 md:pl-72 px-6 max-w-7xl mx-auto space-y-10 relative z-10 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
         {/* Welcome Banner */}
         <section className="relative overflow-hidden bg-gradient-to-br from-primary to-primary-container rounded-lg p-10 text-on-primary shadow-xl">
           <div className="relative z-10 max-w-2xl">
