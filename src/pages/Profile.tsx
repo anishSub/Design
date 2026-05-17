@@ -16,8 +16,8 @@ const Profile: React.FC = () => {
           </div>
         </div>
         <div className="flex items-center gap-4">
-          <button className="p-2 rounded-full hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-200">
-            <span className="material-symbols-outlined text-slate-600">notifications</span>
+          <button aria-label="View notifications" title="View notifications" className="p-2 rounded-full hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-200 focus-visible:ring-2 focus-visible:ring-primary outline-none">
+            <span aria-hidden="true" className="material-symbols-outlined text-slate-600">notifications</span>
           </button>
           <div className="w-8 h-8 rounded-full overflow-hidden border border-surface-variant">
             <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaanTJMgEVL77RrxTAWrxWx5L68a4UOlnEuVNcZADRxZnza9nWdO0J1cHpS6Cl5UTB7BbuQOBM1fJ87HHvtKAqDzcAqMJyWZvkJxvIej-3hw5L6YQqJ6FQleX9qjDPFm16B0RBJrpoxjo88Lp8FAsguO9DwGAeuIqTHPWLU_8kwAqdxnzoIfoDQ92RF3zxPMJsCCRBbSQGQXbGMkuT45r1KNgreIUzGQmf65UR0NThMysGgd_Vp6OOGvWPKf-Daqzp3AumVZA-eQjg" alt="User profile" data-alt="Close-up portrait of a professional nurse in blue scrubs with a warm, confident expression in a bright clinical setting." />
@@ -35,8 +35,8 @@ const Profile: React.FC = () => {
             <div className="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-surface-container overflow-hidden shadow-xl">
               <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFl3o7WhGFW9VT5bjprezgBIXZBRPwbuNcX_2tgAY91XN9RknsiL3GXfKli49guegrhUsB7de4C5C-AYiIraMB0cmvCIgg51Md3kQOBuQpPTAiw3dVb_NU2da386KM1QUXQ8J656pQfJsH2O8W9DeIU-PoPgXeJu8IHTTrJ7ppNC9biHM7XTDH8sm8xiBbuic4FCwEEkAvU7-0Z7z0Otpl0EMPVQBo06myrnG1zxmax25HHDjYZzjHSD37krouazxTU32VYyR57fIG" alt="Avatar" data-alt="Professional profile photo of a healthcare worker in scrubs, bright studio lighting, soft blue background." className="w-full h-full object-cover" />
             </div>
-            <button className="absolute bottom-2 right-2 bg-primary text-white p-2 rounded-full shadow-lg hover:scale-110 transition-transform">
-              <span className="material-symbols-outlined text-sm">edit</span>
+            <button aria-label="Edit profile picture" title="Edit profile picture" className="absolute bottom-2 right-2 bg-primary text-white p-2 rounded-full shadow-lg hover:scale-110 transition-transform focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary outline-none">
+              <span aria-hidden="true" className="material-symbols-outlined text-sm">edit</span>
             </button>
           </div>
 
@@ -67,20 +67,20 @@ const Profile: React.FC = () => {
           {/* Sidebar Navigation (Desktop) */}
           <aside className="lg:col-span-3 space-y-2">
             <nav className="flex lg:flex-col overflow-x-auto no-scrollbar gap-2 p-1 bg-surface-container rounded-lg lg:bg-transparent">
-              <button className="flex items-center gap-3 px-6 py-4 rounded-full w-full whitespace-nowrap transition-all bg-primary-container text-white shadow-md">
-                <span className="material-symbols-outlined">person</span>
+              <button className="flex items-center gap-3 px-6 py-4 rounded-full w-full whitespace-nowrap transition-all bg-primary-container text-white shadow-md focus-visible:ring-2 focus-visible:ring-primary outline-none">
+                <span aria-hidden="true" className="material-symbols-outlined">person</span>
                 <span className="font-semibold">Personal Info</span>
               </button>
-              <button className="flex items-center gap-3 px-6 py-4 rounded-full w-full whitespace-nowrap transition-all text-secondary hover:bg-surface-container-high">
-                <span className="material-symbols-outlined">auto_stories</span>
+              <button className="flex items-center gap-3 px-6 py-4 rounded-full w-full whitespace-nowrap transition-all text-secondary hover:bg-surface-container-high focus-visible:ring-2 focus-visible:ring-primary outline-none">
+                <span aria-hidden="true" className="material-symbols-outlined">auto_stories</span>
                 <span className="font-medium">Study Preferences</span>
               </button>
-              <button className="flex items-center gap-3 px-6 py-4 rounded-full w-full whitespace-nowrap transition-all text-secondary hover:bg-surface-container-high">
-                <span className="material-symbols-outlined">query_stats</span>
+              <button className="flex items-center gap-3 px-6 py-4 rounded-full w-full whitespace-nowrap transition-all text-secondary hover:bg-surface-container-high focus-visible:ring-2 focus-visible:ring-primary outline-none">
+                <span aria-hidden="true" className="material-symbols-outlined">query_stats</span>
                 <span className="font-medium">Statistics</span>
               </button>
-              <Link to="/subscription" className="flex items-center gap-3 px-6 py-4 rounded-full w-full whitespace-nowrap transition-all text-secondary hover:bg-surface-container-high">
-                <span className="material-symbols-outlined">manage_accounts</span>
+              <Link to="/subscription" className="flex items-center gap-3 px-6 py-4 rounded-full w-full whitespace-nowrap transition-all text-secondary hover:bg-surface-container-high focus-visible:ring-2 focus-visible:ring-primary outline-none">
+                <span aria-hidden="true" className="material-symbols-outlined">manage_accounts</span>
                 <span className="font-medium">Account</span>
               </Link>
             </nav>
@@ -94,37 +94,37 @@ const Profile: React.FC = () => {
               <form className="space-y-8">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">First Name</label>
-                    <input type="text" defaultValue="Sarah" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="firstName" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">First Name</label>
+                    <input id="firstName" type="text" defaultValue="Sarah" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Last Name</label>
-                    <input type="text" defaultValue="Jenkins" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="lastName" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Last Name</label>
+                    <input id="lastName" type="text" defaultValue="Jenkins" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Email Address</label>
-                    <input type="email" defaultValue="s.jenkins@clinicalux.org" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="email" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Email Address</label>
+                    <input id="email" type="email" defaultValue="s.jenkins@clinicalux.org" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Phone Number</label>
-                    <input type="tel" defaultValue="+1 (555) 902-3412" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="phone" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Phone Number</label>
+                    <input id="phone" type="tel" defaultValue="+1 (555) 902-3412" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                 </div>
 
                 <div className="pt-8 border-t border-surface-container-high">
                   <h4 className="text-sm font-bold text-secondary mb-6 flex items-center gap-2">
-                    <span className="material-symbols-outlined text-base">lock</span>
+                    <span aria-hidden="true" className="material-symbols-outlined text-base">lock</span>
                     Change Password
                   </h4>
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <input type="password" placeholder="Current Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
-                    <input type="password" placeholder="New Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
-                    <input type="password" placeholder="Confirm Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <input aria-label="Current Password" type="password" placeholder="Current Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <input aria-label="New Password" type="password" placeholder="New Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <input aria-label="Confirm Password" type="password" placeholder="Confirm Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                 </div>
 
                 <div className="flex justify-end pt-4">
-                  <button type="submit" className="bg-primary-container text-white px-10 py-3 rounded-full font-bold shadow-lg shadow-primary-container/20 hover:scale-[1.02] transition-transform active:scale-95">
+                  <button type="submit" className="bg-primary-container text-white px-10 py-3 rounded-full font-bold shadow-lg shadow-primary-container/20 hover:scale-[1.02] transition-transform active:scale-95 focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary outline-none">
                     Save Changes
                   </button>
                 </div>
@@ -156,7 +156,7 @@ const Profile: React.FC = () => {
             <div className="bg-surface-container-low rounded-lg p-8 space-y-6">
               <div className="flex items-center justify-between">
                 <h3 className="text-lg font-bold text-primary">Quick Preferences</h3>
-                <button className="text-primary text-sm font-bold hover:underline">View All</button>
+                <button className="text-primary text-sm font-bold hover:underline focus-visible:ring-2 focus-visible:ring-primary outline-none rounded">View All</button>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div className="bg-surface-container-lowest p-6 rounded-lg space-y-4">
@@ -191,7 +191,7 @@ const Profile: React.FC = () => {
                   <h4 className="font-bold text-on-surface text-lg">Danger Zone</h4>
                   <p className="text-sm text-slate-500 mt-1">Permanently delete your account and all associated study data. This action is irreversible.</p>
                 </div>
-                <button className="px-8 py-3 bg-error text-white font-bold rounded-full shadow-md shadow-error/20 hover:bg-error/90 transition-colors">
+                <button className="px-8 py-3 bg-error text-white font-bold rounded-full shadow-md shadow-error/20 hover:bg-error/90 transition-colors focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-error outline-none">
                   Delete Account
                 </button>
               </div>
