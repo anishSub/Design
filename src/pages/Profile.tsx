@@ -16,8 +16,8 @@ const Profile: React.FC = () => {
           </div>
         </div>
         <div className="flex items-center gap-4">
-          <button className="p-2 rounded-full hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-200">
-            <span className="material-symbols-outlined text-slate-600">notifications</span>
+          <button aria-label="Notifications" title="Notifications" className="p-2 rounded-full hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-200">
+            <span aria-hidden="true" className="material-symbols-outlined text-slate-600">notifications</span>
           </button>
           <div className="w-8 h-8 rounded-full overflow-hidden border border-surface-variant">
             <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaanTJMgEVL77RrxTAWrxWx5L68a4UOlnEuVNcZADRxZnza9nWdO0J1cHpS6Cl5UTB7BbuQOBM1fJ87HHvtKAqDzcAqMJyWZvkJxvIej-3hw5L6YQqJ6FQleX9qjDPFm16B0RBJrpoxjo88Lp8FAsguO9DwGAeuIqTHPWLU_8kwAqdxnzoIfoDQ92RF3zxPMJsCCRBbSQGQXbGMkuT45r1KNgreIUzGQmf65UR0NThMysGgd_Vp6OOGvWPKf-Daqzp3AumVZA-eQjg" alt="User profile" data-alt="Close-up portrait of a professional nurse in blue scrubs with a warm, confident expression in a bright clinical setting." />
@@ -35,8 +35,8 @@ const Profile: React.FC = () => {
             <div className="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-surface-container overflow-hidden shadow-xl">
               <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFl3o7WhGFW9VT5bjprezgBIXZBRPwbuNcX_2tgAY91XN9RknsiL3GXfKli49guegrhUsB7de4C5C-AYiIraMB0cmvCIgg51Md3kQOBuQpPTAiw3dVb_NU2da386KM1QUXQ8J656pQfJsH2O8W9DeIU-PoPgXeJu8IHTTrJ7ppNC9biHM7XTDH8sm8xiBbuic4FCwEEkAvU7-0Z7z0Otpl0EMPVQBo06myrnG1zxmax25HHDjYZzjHSD37krouazxTU32VYyR57fIG" alt="Avatar" data-alt="Professional profile photo of a healthcare worker in scrubs, bright studio lighting, soft blue background." className="w-full h-full object-cover" />
             </div>
-            <button className="absolute bottom-2 right-2 bg-primary text-white p-2 rounded-full shadow-lg hover:scale-110 transition-transform">
-              <span className="material-symbols-outlined text-sm">edit</span>
+            <button aria-label="Edit Profile Picture" title="Edit Profile Picture" className="absolute bottom-2 right-2 bg-primary text-white p-2 rounded-full shadow-lg hover:scale-110 transition-transform">
+              <span aria-hidden="true" className="material-symbols-outlined text-sm">edit</span>
             </button>
           </div>
 
@@ -94,20 +94,20 @@ const Profile: React.FC = () => {
               <form className="space-y-8">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">First Name</label>
-                    <input type="text" defaultValue="Sarah" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="firstName" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">First Name</label>
+                    <input id="firstName" type="text" defaultValue="Sarah" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Last Name</label>
-                    <input type="text" defaultValue="Jenkins" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="lastName" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Last Name</label>
+                    <input id="lastName" type="text" defaultValue="Jenkins" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Email Address</label>
-                    <input type="email" defaultValue="s.jenkins@clinicalux.org" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="email" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Email Address</label>
+                    <input id="email" type="email" defaultValue="s.jenkins@clinicalux.org" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Phone Number</label>
-                    <input type="tel" defaultValue="+1 (555) 902-3412" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <label htmlFor="phone" className="text-xs font-bold uppercase tracking-wider text-slate-500 px-1">Phone Number</label>
+                    <input id="phone" type="tel" defaultValue="+1 (555) 902-3412" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                 </div>
 
@@ -117,9 +117,9 @@ const Profile: React.FC = () => {
                     Change Password
                   </h4>
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <input type="password" placeholder="Current Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
-                    <input type="password" placeholder="New Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
-                    <input type="password" placeholder="Confirm Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <input type="password" aria-label="Current Password" placeholder="Current Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <input type="password" aria-label="New Password" placeholder="New Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
+                    <input type="password" aria-label="Confirm Password" placeholder="Confirm Password" className="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-primary-container rounded-md px-4 py-3 text-on-surface" />
                   </div>
                 </div>
 
