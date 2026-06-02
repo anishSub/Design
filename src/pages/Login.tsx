@@ -1,7 +1,9 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 
 const Login: React.FC = () => {
+  const [showPassword, setShowPassword] = useState(false);
+
   return (
     <div className="bg-background font-body text-on-surface min-h-screen flex flex-col relative overflow-hidden">
       <div className="absolute inset-0 medical-pattern pointer-events-none"></div>
@@ -31,7 +33,23 @@ const Login: React.FC = () => {
                   <a href="#" className="text-xs font-medium text-primary hover:underline">Forgot?</a>
                 </div>
                 <div className="relative">
-                  <input type="password" id="password" name="password" placeholder="••••••••" className="w-full bg-surface-container-low border-none focus:ring-2 focus:ring-primary/20 rounded-md py-4 px-4 text-on-surface placeholder:text-outline transition-all" />
+                  <input
+                    type={showPassword ? "text" : "password"}
+                    id="password"
+                    name="password"
+                    placeholder="••••••••"
+                    className="w-full bg-surface-container-low border-none focus:ring-2 focus:ring-primary/20 rounded-md py-4 pl-4 pr-12 text-on-surface placeholder:text-outline transition-all"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setShowPassword(!showPassword)}
+                    aria-label={showPassword ? "Hide password" : "Show password"}
+                    className="absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-primary focus-visible:ring-2 focus-visible:ring-primary outline-none rounded p-1 transition-colors"
+                  >
+                    <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
+                      {showPassword ? 'visibility_off' : 'visibility'}
+                    </span>
+                  </button>
                 </div>
               </div>
 
@@ -42,7 +60,7 @@ const Login: React.FC = () => {
 
               <Link to="/dashboard" className="w-full bg-primary-container text-on-primary py-4 rounded-full font-bold text-sm tracking-wide shadow-lg shadow-primary-container/20 hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-2">
                 <span>Login</span>
-                <span className="material-symbols-outlined text-lg">arrow_forward</span>
+                <span className="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
               </Link>
             </form>
 
