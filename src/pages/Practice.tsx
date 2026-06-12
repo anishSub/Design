@@ -15,11 +15,20 @@ const Practice: React.FC = () => {
           <Link to="/leaderboard" className="text-slate-500 hover:text-blue-800 transition-colors">Leaderboard</Link>
         </div>
         <div className="flex items-center gap-4">
-          <button className="p-2 hover:bg-blue-50/50 rounded-lg active:scale-95 duration-200 transition-all">
-            <span className="material-symbols-outlined text-blue-900">notifications</span>
+          <button
+            aria-label="View notifications"
+            title="View notifications"
+            className="p-2 hover:bg-blue-50/50 rounded-lg active:scale-95 duration-200 transition-all focus-visible:ring-2 focus-visible:ring-primary outline-none"
+          >
+            <span className="material-symbols-outlined text-blue-900" aria-hidden="true">notifications</span>
           </button>
-          <Link to="/profile" className="p-2 hover:bg-blue-50/50 rounded-lg active:scale-95 duration-200 transition-all">
-            <span className="material-symbols-outlined text-blue-900">account_circle</span>
+          <Link
+            to="/profile"
+            aria-label="View profile"
+            title="View profile"
+            className="p-2 hover:bg-blue-50/50 rounded-lg active:scale-95 duration-200 transition-all focus-visible:ring-2 focus-visible:ring-primary outline-none"
+          >
+            <span className="material-symbols-outlined text-blue-900" aria-hidden="true">account_circle</span>
           </Link>
         </div>
       </nav>

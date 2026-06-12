@@ -1,0 +1,3 @@
+## 2024-05-15 - Icon-Only Button Accessibility Pattern
+**Learning:** Found a recurring pattern of icon-only buttons (using Material Symbols) without accessible names (`aria-label`) or screen-reader hiding for the icon text itself (`aria-hidden="true"`). The focus states for keyboard navigation were also not robust.
+**Action:** Always ensure that any interactive element with only an icon has an explicit `aria-label` (and optionally `title`), the inner icon text element has `aria-hidden="true"`, and the button has robust `focus-visible:ring-2 focus-visible:ring-primary outline-none` styles for keyboard navigation.
