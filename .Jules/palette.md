@@ -1,0 +1,3 @@
+## 2024-06-25 - Show/Hide Password Toggle
+**Learning:** Adding a show/hide password toggle significantly improves the UX of login and registration forms, reducing errors and frustration. The pattern requires carefully maintaining the input's state and adding `aria-hidden="true"` to the inner Material Symbol icon to prevent screen reader redundancy, while providing a meaningful `aria-label` on the parent button. Ensure enough padding on the input so the text doesn't overlap the absolute-positioned button.
+**Action:** Always implement a visibility toggle on password fields using standard state management, `type="button"` on the toggle element to prevent form submission, and robust focus-visible outlines.
