@@ -1,0 +1,3 @@
+## 2024-06-28 - Input Paddings for Absolute-Positioned Elements
+**Learning:** Adding absolute-positioned interactive elements (like a password toggle button) inside an input field container without sufficient padding causes the typed text to overlap with the element, creating a poor user experience. Also, the toggle element itself needs `type="button"` to prevent implicit form submission when clicked inside a `<form>`.
+**Action:** Always verify that input fields have adequate padding (e.g., `pr-12` in Tailwind) to accommodate absolute-positioned inner elements, and ensure inner buttons explicitly declare `type="button"`.
