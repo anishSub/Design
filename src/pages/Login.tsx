@@ -1,7 +1,9 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 
 const Login: React.FC = () => {
+  const [showPassword, setShowPassword] = useState(false);
+
   return (
     <div className="bg-background font-body text-on-surface min-h-screen flex flex-col relative overflow-hidden">
       <div className="absolute inset-0 medical-pattern pointer-events-none"></div>
@@ -30,8 +32,18 @@ const Login: React.FC = () => {
                   <label htmlFor="password" className="block text-xs font-semibold uppercase tracking-wider text-secondary">Password</label>
                   <a href="#" className="text-xs font-medium text-primary hover:underline">Forgot?</a>
                 </div>
-                <div className="relative">
-                  <input type="password" id="password" name="password" placeholder="••••••••" className="w-full bg-surface-container-low border-none focus:ring-2 focus:ring-primary/20 rounded-md py-4 px-4 text-on-surface placeholder:text-outline transition-all" />
+                <div className="relative flex items-center">
+                  <input type={showPassword ? "text" : "password"} id="password" name="password" placeholder="••••••••" className="w-full bg-surface-container-low border-none focus:ring-2 focus:ring-primary/20 rounded-md py-4 pl-4 pr-12 text-on-surface placeholder:text-outline transition-all" />
+                  <button
+                    type="button"
+                    onClick={() => setShowPassword(!showPassword)}
+                    aria-label={showPassword ? "Hide password" : "Show password"}
+                    className="absolute right-3 p-1 rounded-full text-on-surface-variant hover:bg-surface-container-high focus:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors flex items-center justify-center"
+                  >
+                    <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
+                      {showPassword ? 'visibility_off' : 'visibility'}
+                    </span>
+                  </button>
                 </div>
               </div>
 
