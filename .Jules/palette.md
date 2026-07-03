@@ -1,0 +1,3 @@
+## 2026-07-03 - Absolute-Positioned Interactive Elements & Explicit Button Types
+**Learning:** When adding absolute-positioned interactive elements inside input fields (e.g., a show/hide password toggle), the input field requires sufficient padding (e.g., `pr-12` in Tailwind) to prevent text overlap. Additionally, buttons that serve as simple toggles within forms must explicitly have `type="button"` set to avoid triggering unintended form submissions, and icon-only buttons need proper ARIA labels and title attributes for accessibility.
+**Action:** Always verify input padding and button types when embedding interactive icons within form fields, and ensure screen readers can access the button's purpose.
